@@ -1,0 +1,34 @@
+@N: MF916 |Option synthesis_strategy=base is enabled. 
+@N: MF248 |Running in 64-bit mode.
+@N: MF666 |Clock conversion enabled. (Command "set_option -fix_gated_and_generated_clocks 1" in the project file.)
+@N: MO231 :"c:\users\admin\documents\nco-v3\src\pwm_nco.vhd":104:8:104:9|Found counter in view:work.pwm_nco_demo(rtl) instance pwm_counter[15:0] 
+@N: FA113 :"c:\users\admin\documents\nco-v3\src\nco.vhd":40:29:40:48|Pipelining module un2_phase_acc[7:0]. For more information, search for "pipelining" in Online Help.
+@N: MF169 :"c:\users\admin\documents\nco-v3\src\nco.vhd":35:8:35:9|Pushed in register phase_acc[7:0].
+@N: MF169 :"c:\users\admin\documents\nco-v3\src\pwm_nco.vhd":145:8:145:9|Pushed in register freq_state[1:0].
+@N: MF169 :"c:\users\admin\documents\nco-v3\src\nco.vhd":47:8:47:9|Pushed in register phase[7:0].
+@N: BN362 :"c:\users\admin\documents\nco-v3\src\nco.vhd":47:8:47:9|Removing sequential instance Gen_NCOs\.8\.NCO_inst.phase[3] (in view: work.pwm_nco_demo(rtl)) because it does not drive other instances.
+@N: BN362 :"c:\users\admin\documents\nco-v3\src\nco.vhd":47:8:47:9|Removing sequential instance Gen_NCOs\.8\.NCO_inst.phase[2] (in view: work.pwm_nco_demo(rtl)) because it does not drive other instances.
+@N: BN362 :"c:\users\admin\documents\nco-v3\src\nco.vhd":47:8:47:9|Removing sequential instance Gen_NCOs\.8\.NCO_inst.phase[1] (in view: work.pwm_nco_demo(rtl)) because it does not drive other instances.
+@N: BN362 :"c:\users\admin\documents\nco-v3\src\nco.vhd":47:8:47:9|Removing sequential instance Gen_NCOs\.8\.NCO_inst.phase[0] (in view: work.pwm_nco_demo(rtl)) because it does not drive other instances.
+@N: BN362 :"c:\users\admin\documents\nco-v3\src\nco.vhd":47:8:47:9|Removing sequential instance Gen_NCOs\.8\.NCO_inst.phase[7] (in view: work.pwm_nco_demo(rtl)) because it does not drive other instances.
+@N: BN362 :"c:\users\admin\documents\nco-v3\src\nco.vhd":47:8:47:9|Removing sequential instance Gen_NCOs\.8\.NCO_inst.phase[6] (in view: work.pwm_nco_demo(rtl)) because it does not drive other instances.
+@N: BN362 :"c:\users\admin\documents\nco-v3\src\nco.vhd":47:8:47:9|Removing sequential instance Gen_NCOs\.8\.NCO_inst.phase[5] (in view: work.pwm_nco_demo(rtl)) because it does not drive other instances.
+@N: BN362 :"c:\users\admin\documents\nco-v3\src\nco.vhd":47:8:47:9|Removing sequential instance Gen_NCOs\.8\.NCO_inst.phase[4] (in view: work.pwm_nco_demo(rtl)) because it does not drive other instances.
+@N: BZ173 :"c:\users\admin\documents\nco-v3\src\sine_lut.vhd":31:22:31:31|ROM Gen_NCOs\.3\.NCO_inst.sine_lut_I.sine_2_0[13:0] (in view: work.pwm_nco_demo(rtl)) mapped in logic.
+@N: BZ173 :"c:\users\admin\documents\nco-v3\src\sine_lut.vhd":31:22:31:31|ROM Gen_NCOs\.7\.NCO_inst.sine_lut_I.sine_2_0[13:0] (in view: work.pwm_nco_demo(rtl)) mapped in logic.
+@N: BZ173 :"c:\users\admin\documents\nco-v3\src\sine_lut.vhd":31:22:31:31|ROM Gen_NCOs\.7\.NCO_inst.sine_lut_I.sine_2_0[13:0] (in view: work.pwm_nco_demo(rtl)) mapped in logic.
+@N: MO106 :"c:\users\admin\documents\nco-v3\src\sine_lut.vhd":31:22:31:31|Found ROM Gen_NCOs\.7\.NCO_inst.sine_lut_I.sine_2_0[13:0] (in view: work.pwm_nco_demo(rtl)) with 16 words by 14 bits.
+@N: BZ173 :"c:\users\admin\documents\nco-v3\src\sine_lut.vhd":31:22:31:31|ROM Gen_NCOs\.3\.NCO_inst.sine_lut_I.sine_2_0[13:0] (in view: work.pwm_nco_demo(rtl)) mapped in logic.
+@N: MO106 :"c:\users\admin\documents\nco-v3\src\sine_lut.vhd":31:22:31:31|Found ROM Gen_NCOs\.3\.NCO_inst.sine_lut_I.sine_2_0[13:0] (in view: work.pwm_nco_demo(rtl)) with 32 words by 14 bits.
+@N: FX211 |Packed ROM Gen_NCOs\.8\.NCO_inst.sine_lut_I.sine_2_0[13:0] (8 input, 14 output) to Block SelectRAM 
+@N: FX214 :"c:\users\admin\documents\nco-v3\src\sine_lut.vhd":31:22:31:31|Generating ROM Gen_NCOs\.1\.NCO_inst.sine_lut_I.sine_2_0[13:0] (in view: work.pwm_nco_demo(rtl)).
+@N: FX214 :"c:\users\admin\documents\nco-v3\src\sine_lut.vhd":31:22:31:31|Generating ROM Gen_NCOs\.5\.NCO_inst.sine_lut_I.sine_2_0[13:0] (in view: work.pwm_nco_demo(rtl)).
+@N: FX214 :"c:\users\admin\documents\nco-v3\src\sine_lut.vhd":31:22:31:31|Generating ROM Gen_NCOs\.2\.NCO_inst.sine_lut_I.sine_2_0[13:0] (in view: work.pwm_nco_demo(rtl)).
+@N: FX214 :"c:\users\admin\documents\nco-v3\src\sine_lut.vhd":31:22:31:31|Generating ROM Gen_NCOs\.4\.NCO_inst.sine_lut_I.sine_2_0[13:0] (in view: work.pwm_nco_demo(rtl)).
+@N: FX214 :"c:\users\admin\documents\nco-v3\src\sine_lut.vhd":31:22:31:31|Generating ROM Gen_NCOs\.0\.NCO_inst.sine_lut_I.sine_2_0[13:0] (in view: work.pwm_nco_demo(rtl)).
+@N: FX214 :"c:\users\admin\documents\nco-v3\src\sine_lut.vhd":31:22:31:31|Generating ROM Gen_NCOs\.6\.NCO_inst.sine_lut_I.sine_2_0[13:0] (in view: work.pwm_nco_demo(rtl)).
+@N: FX164 |The option to pack registers in the IOB has not been specified. Please set syn_useioff attribute.  
+@N: FX1056 |Writing EDF file: C:\Users\Admin\Documents\NCO-v3\impl1\Projeto_impl1.edi
+@N: BW106 |Synplicity Constraint File capacitance units using default value of 1pF 
+@N: MT320 |This timing report is an estimate of place and route data. For final timing results, use the FPGA vendor place and route report.
+@N: MT322 |Clock constraints include only register-to-register paths associated with each individual clock.

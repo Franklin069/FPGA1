@@ -1,0 +1,25 @@
+@N: CD630 :"C:\Users\Admin\Documents\NCO-v3\src\pwm_nco.vhd":5:7:5:18|Synthesizing work.pwm_nco_demo.rtl.
+@N: CD630 :"C:\Users\Admin\Documents\NCO-v3\src\nco.vhd":6:7:6:9|Synthesizing work.nco.rtl.
+@N: CD630 :"C:\Users\Admin\Documents\NCO-v3\src\sine_lut.vhd":6:7:6:14|Synthesizing work.sine_lut.rtl.
+Post processing for work.sine_lut.rtl
+Running optimization stage 1 on sine_lut .......
+Finished optimization stage 1 on sine_lut (CPU Time 0h:00m:00s, Memory Used current: 98MB peak: 99MB)
+Post processing for work.nco.rtl
+Running optimization stage 1 on nco .......
+Finished optimization stage 1 on nco (CPU Time 0h:00m:00s, Memory Used current: 98MB peak: 99MB)
+Post processing for work.pwm_nco_demo.rtl
+Running optimization stage 1 on pwm_nco_demo .......
+@W: CL169 :"C:\Users\Admin\Documents\NCO-v3\src\pwm_nco.vhd":145:8:145:9|Pruning unused register btn_freq_pulse_3. Make sure that there are no unused intermediate registers.
+Finished optimization stage 1 on pwm_nco_demo (CPU Time 0h:00m:00s, Memory Used current: 101MB peak: 102MB)
+Running optimization stage 2 on sine_lut .......
+Finished optimization stage 2 on sine_lut (CPU Time 0h:00m:00s, Memory Used current: 100MB peak: 102MB)
+Running optimization stage 2 on nco .......
+Finished optimization stage 2 on nco (CPU Time 0h:00m:00s, Memory Used current: 101MB peak: 102MB)
+Running optimization stage 2 on pwm_nco_demo .......
+Finished optimization stage 2 on pwm_nco_demo (CPU Time 0h:00m:00s, Memory Used current: 102MB peak: 103MB)
+
+For a summary of runtime per design unit, please see file:
+==========================================================
+@L: C:\Users\Admin\Documents\NCO-v3\impl1\synwork\layer0.duruntime
+
+

@@ -1,0 +1,1 @@
+project -fileorder "C:/lscc/diamond/3.14/cae_library/synthesis/vhdl/ecp5u.vhd" "C:/Users/Admin/Documents/NCO-v3/src/sine_lut.vhd" "C:/Users/Admin/Documents/NCO-v3/src/nco.vhd" "C:/Users/Admin/Documents/NCO-v3/src/pwm_nco.vhd" 

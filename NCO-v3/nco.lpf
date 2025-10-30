@@ -1,0 +1,53 @@
+# Arquivo LPF para o projeto NCO
+# Placa Alvo: Colorlight i9
+# Top-Level: pwm_nco_demo
+
+# --- Entradas da Placa ---
+
+# Clock principal da placa (25MHz)
+LOCATE COMP "clk_i" SITE "P3";
+IOBUF PORT "clk_i" IO_TYPE=LVCMOS33;
+FREQUENCY PORT "clk_i" 25.000000 MHz;
+
+# Reset (Mapeado para KEY1 - Ativo Baixo)
+# (O VHDL usa rst_i = '0' para resetar)
+LOCATE COMP "rst_i" SITE "F20";
+IOBUF PORT "rst_i" IO_TYPE=LVCMOS33 PULLMODE=UP;
+
+# Botão de Ciclo de Frequência (Mapeado para KEY2 - Ativo Baixo)
+LOCATE COMP "btn_freq_i" SITE "C3";
+IOBUF PORT "btn_freq_i" IO_TYPE=LVCMOS33 PULLMODE=UP;
+
+# Botão de Modo Extremo (Mapeado para Header P8, Pin 1 - Ativo Baixo)
+# Conecte um fio deste pino (B20) ao GND para ativar
+LOCATE COMP "btn_extreme_i" SITE "B20";
+IOBUF PORT "btn_extreme_i" IO_TYPE=LVCMOS33 PULLMODE=UP;
+
+# --- Saídas PWM para LEDs (9 Pinos) ---
+
+# LED 0 
+LOCATE COMP "led_pwm_o[0]" SITE "D1";
+IOBUF PORT "led_pwm_o[0]" IO_TYPE=LVCMOS33;
+
+# LED 1 
+LOCATE COMP "led_pwm_o[1]" SITE "C1";
+IOBUF PORT "led_pwm_o[1]" IO_TYPE=LVCMOS33;
+
+# LEDs 2-8 (Mapeados para o Header P8 para protoboard)
+# Conecte 7 LEDs (com resistores) do P8 ao GND
+LOCATE COMP "led_pwm_o[2]" SITE "E2"; # P8 Pin 2
+LOCATE COMP "led_pwm_o[3]" SITE "D2"; # P8 Pin 3
+LOCATE COMP "led_pwm_o[4]" SITE "C2"; # P8 Pin 4
+LOCATE COMP "led_pwm_o[5]" SITE "E3"; # P8 Pin 5
+LOCATE COMP "led_pwm_o[6]" SITE "B1"; # P8 Pin 6
+LOCATE COMP "led_pwm_o[7]" SITE "A3"; # P8 Pin 7
+LOCATE COMP "led_pwm_o[8]" SITE "B4"; # P8 Pin 8 (Este é o LED 9, de freq ajustável)
+
+# Define o IO para os pinos do header
+IOBUF PORT "led_pwm_o[2]" IO_TYPE=LVCMOS33;
+IOBUF PORT "led_pwm_o[3]" IO_TYPE=LVCMOS33;
+IOBUF PORT "led_pwm_o[4]" IO_TYPE=LVCMOS33;
+IOBUF PORT "led_pwm_o[5]" IO_TYPE=LVCMOS33;
+IOBUF PORT "led_pwm_o[6]" IO_TYPE=LVCMOS33;
+IOBUF PORT "led_pwm_o[7]" IO_TYPE=LVCMOS33;
+IOBUF PORT "led_pwm_o[8]" IO_TYPE=LVCMOS33;

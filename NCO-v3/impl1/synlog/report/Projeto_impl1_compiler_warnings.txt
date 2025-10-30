@@ -1,0 +1,2 @@
+@W: CL169 :"C:\Users\Admin\Documents\NCO-v3\src\pwm_nco.vhd":145:8:145:9|Pruning unused register btn_freq_pulse_3. Make sure that there are no unused intermediate registers.
+

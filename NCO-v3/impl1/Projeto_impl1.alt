@@ -1,0 +1,21 @@
+NOTE Copyright (C), 1992-2010, Lattice Semiconductor Corporation *
+NOTE All Rights Reserved *
+NOTE DATE CREATED: Wed Oct 22 20:41:06 2025 *
+NOTE DESIGN NAME: pwm_nco_demo *
+NOTE DEVICE NAME: LFE5U-45F-6CABGA381 *
+NOTE PIN ASSIGNMENTS *
+NOTE PINS led_pwm_o[0] : D1 : out *
+NOTE PINS clk_i : P3 : in *
+NOTE PINS led_pwm_o[8] : B4 : out *
+NOTE PINS led_pwm_o[7] : A3 : out *
+NOTE PINS led_pwm_o[6] : B1 : out *
+NOTE PINS led_pwm_o[5] : E3 : out *
+NOTE PINS led_pwm_o[4] : C2 : out *
+NOTE PINS led_pwm_o[3] : D2 : out *
+NOTE PINS led_pwm_o[2] : E2 : out *
+NOTE PINS led_pwm_o[1] : C1 : out *
+NOTE PINS btn_extreme_i : B20 : in *
+NOTE PINS btn_freq_i : C3 : in *
+NOTE PINS rst_i : F20 : in *
+NOTE CONFIGURATION MODE: JTAG *
+NOTE COMPRESSION: off *

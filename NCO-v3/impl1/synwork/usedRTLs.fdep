@@ -1,0 +1,7 @@
+#List of actual used RTLs.
+
+File                                                               Type     IN_PROJECT/INCLUDED/LIBRARY
+
+"C:\Users\Admin\Documents\NCO-v3\src\pwm_nco.vhd"                  vhdl                      IN PROJECT
+"C:\Users\Admin\Documents\NCO-v3\src\nco.vhd"                      vhdl                      IN PROJECT
+"C:\Users\Admin\Documents\NCO-v3\src\sine_lut.vhd"                 vhdl                      IN PROJECT

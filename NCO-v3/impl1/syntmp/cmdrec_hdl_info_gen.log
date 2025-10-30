@@ -1,0 +1,10 @@
+C:\lscc\diamond\3.14\synpbase\bin64\c_vhdl.exe  -osyn  C:\Users\Admin\Documents\NCO-v3\impl1\synwork\Projeto_impl1_hdl_.srs  -top  pwm_nco_demo  -prodtype  synplify_pro  -dspmac -fixsmult -infer_seqShift -nram -sdff_counter -divnmod -nostructver  -lattice  -encrypt  -pro  -dmgen  C:\Users\Admin\Documents\NCO-v3\impl1\dm  -lite -ui -fid2 -ram -sharing on -ll 2000 -autosm  -work_is_curlib 0  -ignore_undefined_lib  -lib work C:\lscc\diamond\3.14\cae_library\synthesis\vhdl\ecp5u.vhd -lib work C:\Users\Admin\Documents\NCO-v3\src\nco.vhd -lib work C:\Users\Admin\Documents\NCO-v3\src\pwm_nco.vhd -lib work C:\Users\Admin\Documents\NCO-v3\src\sine_lut.vhd  -log  C:\Users\Admin\Documents\NCO-v3\impl1\syntax.log  -fileorder  C:\Users\Admin\Documents\NCO-v3\impl1\syntmp\hdlorder.tcl  -jobname  "hdl_info_gen" 
+relcom:..\..\..\..\..\..\lscc\diamond\3.14\synpbase\bin64\c_vhdl.exe -osyn ..\synwork\Projeto_impl1_hdl_.srs -top pwm_nco_demo -prodtype synplify_pro -dspmac -fixsmult -infer_seqShift -nram -sdff_counter -divnmod -nostructver -lattice -encrypt -pro -dmgen ..\dm -lite -ui -fid2 -ram -sharing on -ll 2000 -autosm -work_is_curlib 0 -ignore_undefined_lib -lib work ..\..\..\..\..\..\lscc\diamond\3.14\cae_library\synthesis\vhdl\ecp5u.vhd -lib work ..\..\src\nco.vhd -lib work ..\..\src\pwm_nco.vhd -lib work ..\..\src\sine_lut.vhd -log ..\syntax.log -fileorder hdlorder.tcl -jobname "hdl_info_gen"
+rc:0 success:1 runtime:0
+file:..\synwork\projeto_impl1_hdl_.srs|io:o|time:0|size:-1|exec:0|csum:
+file:..\..\..\..\..\..\lscc\diamond\3.14\cae_library\synthesis\vhdl\ecp5u.vhd|io:i|time:1614238694|size:95858|exec:0|csum:09A233CA3378C2C7D322DAC246A99AC8
+file:..\..\src\nco.vhd|io:i|time:1761086390|size:1772|exec:0|csum:517396D6C138FCB40F2418528012486B
+file:..\..\src\pwm_nco.vhd|io:i|time:1761176357|size:9200|exec:0|csum:F673DA3BB2BFE4AFD3A573AA02197BFA
+file:..\..\src\sine_lut.vhd|io:i|time:1761086390|size:1201|exec:0|csum:BFE1C8437BD1C8FE5A4623D9F98FB150
+file:..\syntax.log|io:o|time:1761176424|size:1547|exec:0|csum:
+file:..\..\..\..\..\..\lscc\diamond\3.14\synpbase\bin64\c_vhdl.exe|io:i|time:1727134361|size:7722496|exec:1|csum:865367CDD8FB6E1C8C698A2B30209416

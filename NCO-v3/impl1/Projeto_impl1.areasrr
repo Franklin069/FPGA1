@@ -1,0 +1,314 @@
+----------------------------------------------------------------------
+Report for cell pwm_nco_demo.rtl
+
+Register bits: 305 of 43848 (1%)
+PIC Latch:       0
+I/O cells:       13
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                              CCU2C      203       100.0
+                             DP16KD        1       100.0
+                            FD1P3BX       13       100.0
+                            FD1P3DX       50       100.0
+                            FD1S3DX      240       100.0
+                                GSR        1       100.0
+                                 IB        4       100.0
+                           IFS1P3BX        2       100.0
+                                INV        7       100.0
+                                 OB        9       100.0
+                           ORCALUT4      130       100.0
+                              PFUMX        9       100.0
+                                PUR        1       100.0
+                          ROM128X1A       56       100.0
+                           ROM64X1A       28       100.0
+                                VHI       19       100.0
+                                VLO       19       100.0
+SUB MODULES 
+                              nco_0        1       100.0
+                              nco_1        1       100.0
+                              nco_2        1       100.0
+                              nco_3        1       100.0
+                              nco_4        1       100.0
+                              nco_5        1       100.0
+                              nco_6        1       100.0
+                              nco_7        1       100.0
+                              nco_8        1       100.0
+                           sine_lut        1       100.0
+                        sine_lut_10        1       100.0
+                        sine_lut_11        1       100.0
+                        sine_lut_12        1       100.0
+                        sine_lut_13        1       100.0
+                        sine_lut_14        1       100.0
+                        sine_lut_15        1       100.0
+                         sine_lut_6        1       100.0
+                         sine_lut_9        1       100.0
+                            
+                         TOTAL           810           
+----------------------------------------------------------------------
+Report for cell nco_0.netlist
+  Original Cell name nco
+     Instance path:  Gen_NCOs.1.NCO_inst
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                              CCU2C        8         3.9
+                            FD1P3DX        5        10.0
+                            FD1S3DX       21         8.8
+                           ORCALUT4        7         5.4
+                           ROM64X1A       14        50.0
+                                VHI        2        10.5
+                                VLO        2        10.5
+SUB MODULES 
+                        sine_lut_15        1       100.0
+                            
+                         TOTAL            60           
+----------------------------------------------------------------------
+Report for cell sine_lut_15.netlist
+  Original Cell name sine_lut
+     Instance path:  Gen_NCOs.1.NCO_inst.sine_lut_I
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                            FD1S3DX       14         5.8
+                           ROM64X1A       14        50.0
+                                VHI        1         5.3
+                                VLO        1         5.3
+                            
+                         TOTAL            30           
+----------------------------------------------------------------------
+Report for cell nco_1.netlist
+  Original Cell name nco
+     Instance path:  Gen_NCOs.7.NCO_inst
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                              CCU2C        8         3.9
+                            FD1P3DX        3         6.0
+                            FD1S3DX       19         7.9
+                                INV        1        14.3
+                           ORCALUT4       17        13.1
+                                VHI        2        10.5
+                                VLO        2        10.5
+SUB MODULES 
+                        sine_lut_14        1       100.0
+                            
+                         TOTAL            53           
+----------------------------------------------------------------------
+Report for cell sine_lut_14.netlist
+  Original Cell name sine_lut
+     Instance path:  Gen_NCOs.7.NCO_inst.sine_lut_I
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                            FD1S3DX       14         5.8
+                                INV        1        14.3
+                           ORCALUT4       13        10.0
+                                VHI        1         5.3
+                                VLO        1         5.3
+                            
+                         TOTAL            30           
+----------------------------------------------------------------------
+Report for cell nco_2.netlist
+  Original Cell name nco
+     Instance path:  Gen_NCOs.2.NCO_inst
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                              CCU2C       12         5.9
+                            FD1P3DX        6        12.0
+                            FD1S3DX       22         9.2
+                           ORCALUT4        1         0.8
+                          ROM128X1A       14        25.0
+                                VHI        2        10.5
+                                VLO        2        10.5
+SUB MODULES 
+                        sine_lut_13        1       100.0
+                            
+                         TOTAL            60           
+----------------------------------------------------------------------
+Report for cell sine_lut_13.netlist
+  Original Cell name sine_lut
+     Instance path:  Gen_NCOs.2.NCO_inst.sine_lut_I
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                            FD1S3DX       14         5.8
+                          ROM128X1A       14        25.0
+                                VHI        1         5.3
+                                VLO        1         5.3
+                            
+                         TOTAL            30           
+----------------------------------------------------------------------
+Report for cell nco_3.netlist
+  Original Cell name nco
+     Instance path:  Gen_NCOs.4.NCO_inst
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                              CCU2C       12         5.9
+                            FD1P3DX        6        12.0
+                            FD1S3DX       22         9.2
+                           ORCALUT4        1         0.8
+                          ROM128X1A       14        25.0
+                                VHI        2        10.5
+                                VLO        2        10.5
+SUB MODULES 
+                        sine_lut_12        1       100.0
+                            
+                         TOTAL            60           
+----------------------------------------------------------------------
+Report for cell sine_lut_12.netlist
+  Original Cell name sine_lut
+     Instance path:  Gen_NCOs.4.NCO_inst.sine_lut_I
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                            FD1S3DX       14         5.8
+                          ROM128X1A       14        25.0
+                                VHI        1         5.3
+                                VLO        1         5.3
+                            
+                         TOTAL            30           
+----------------------------------------------------------------------
+Report for cell nco_4.netlist
+  Original Cell name nco
+     Instance path:  Gen_NCOs.5.NCO_inst
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                              CCU2C        8         3.9
+                            FD1P3DX        5        10.0
+                            FD1S3DX       21         8.8
+                           ORCALUT4        7         5.4
+                           ROM64X1A       14        50.0
+                                VHI        2        10.5
+                                VLO        2        10.5
+SUB MODULES 
+                        sine_lut_11        1       100.0
+                            
+                         TOTAL            60           
+----------------------------------------------------------------------
+Report for cell sine_lut_11.netlist
+  Original Cell name sine_lut
+     Instance path:  Gen_NCOs.5.NCO_inst.sine_lut_I
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                            FD1S3DX       14         5.8
+                           ROM64X1A       14        50.0
+                                VHI        1         5.3
+                                VLO        1         5.3
+                            
+                         TOTAL            30           
+----------------------------------------------------------------------
+Report for cell nco_5.netlist
+  Original Cell name nco
+     Instance path:  Gen_NCOs.3.NCO_inst
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                              CCU2C        8         3.9
+                            FD1P3DX        4         8.0
+                            FD1S3DX       20         8.3
+                                INV        1        14.3
+                           ORCALUT4       37        28.5
+                              PFUMX        9       100.0
+                                VHI        2        10.5
+                                VLO        2        10.5
+SUB MODULES 
+                        sine_lut_10        1       100.0
+                            
+                         TOTAL            84           
+----------------------------------------------------------------------
+Report for cell sine_lut_10.netlist
+  Original Cell name sine_lut
+     Instance path:  Gen_NCOs.3.NCO_inst.sine_lut_I
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                            FD1S3DX       14         5.8
+                                INV        1        14.3
+                           ORCALUT4       31        23.8
+                              PFUMX        9       100.0
+                                VHI        1         5.3
+                                VLO        1         5.3
+                            
+                         TOTAL            57           
+----------------------------------------------------------------------
+Report for cell nco_6.netlist
+  Original Cell name nco
+     Instance path:  Gen_NCOs.0.NCO_inst
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                              CCU2C       12         5.9
+                            FD1P3DX        6        12.0
+                            FD1S3DX       22         9.2
+                           ORCALUT4        1         0.8
+                          ROM128X1A       14        25.0
+                                VHI        2        10.5
+                                VLO        2        10.5
+SUB MODULES 
+                         sine_lut_9        1       100.0
+                            
+                         TOTAL            60           
+----------------------------------------------------------------------
+Report for cell sine_lut_9.netlist
+  Original Cell name sine_lut
+     Instance path:  Gen_NCOs.0.NCO_inst.sine_lut_I
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                            FD1S3DX       14         5.8
+                          ROM128X1A       14        25.0
+                                VHI        1         5.3
+                                VLO        1         5.3
+                            
+                         TOTAL            30           
+----------------------------------------------------------------------
+Report for cell nco_7.netlist
+  Original Cell name nco
+     Instance path:  Gen_NCOs.8.NCO_inst
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                              CCU2C       13         6.4
+                             DP16KD        1       100.0
+                            FD1P3BX        6        46.2
+                            FD1P3DX        8        16.0
+                            FD1S3DX       14         5.8
+                                INV        2        28.6
+                           ORCALUT4       15        11.5
+                                VHI        2        10.5
+                                VLO        2        10.5
+SUB MODULES 
+                         sine_lut_6        1       100.0
+                            
+                         TOTAL            64           
+----------------------------------------------------------------------
+Report for cell sine_lut_6.netlist
+  Original Cell name sine_lut
+     Instance path:  Gen_NCOs.8.NCO_inst.sine_lut_I
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                             DP16KD        1       100.0
+                            FD1S3DX       14         5.8
+                           ORCALUT4       14        10.8
+                                VHI        1         5.3
+                                VLO        1         5.3
+                            
+                         TOTAL            31           
+----------------------------------------------------------------------
+Report for cell nco_8.netlist
+  Original Cell name nco
+     Instance path:  Gen_NCOs.6.NCO_inst
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                              CCU2C       12         5.9
+                            FD1P3DX        6        12.0
+                            FD1S3DX       22         9.2
+                           ORCALUT4        1         0.8
+                          ROM128X1A       14        25.0
+                                VHI        2        10.5
+                                VLO        2        10.5
+SUB MODULES 
+                           sine_lut        1       100.0
+                            
+                         TOTAL            60           
+----------------------------------------------------------------------
+Report for cell sine_lut.netlist
+  Original Cell name sine_lut
+     Instance path:  Gen_NCOs.6.NCO_inst.sine_lut_I
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                            FD1S3DX       14         5.8
+                          ROM128X1A       14        25.0
+                                VHI        1         5.3
+                                VLO        1         5.3
+                            
+                         TOTAL            30           

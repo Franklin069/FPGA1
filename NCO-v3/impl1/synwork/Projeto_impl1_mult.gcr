@@ -1,0 +1,8 @@
+i clk_i
+m 0 0
+u 38 336
+p {p:clk_i}{t:btn_freq_prev.C}
+e ckid0_0 {t:btn_freq_prev.C} dffse
+c ckid0_0 {p:clk_i} port Unsupported/too complex instance on clock path
+l 0 0 0 0 0 0
+r 0 0 0 0 0 0 0 0

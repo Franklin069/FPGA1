@@ -1,0 +1,1035 @@
+
+Loading design for application trce from file projeto_impl1.ncd.
+Design name: pwm_nco_demo
+NCD version: 3.3
+Vendor:      LATTICE
+Device:      LFE5U-45F
+Package:     CABGA381
+Performance: 6
+Loading device for application trce from file 'sa5p45.nph' in environment: C:/lscc/diamond/3.14/ispfpga.
+Package Status:                     Final          Version 1.50.
+Performance Hardware Data Status:   Final          Version 55.1.
+Setup and Hold Report
+
+--------------------------------------------------------------------------------
+Lattice TRACE Report - Setup, Version Diamond (64-bit) 3.14.0.75.2
+Wed Oct 22 20:41:02 2025
+
+Copyright (c) 1991-1994 by NeoCAD Inc. All rights reserved.
+Copyright (c) 1995 AT&T Corp.   All rights reserved.
+Copyright (c) 1995-2001 Lucent Technologies Inc.  All rights reserved.
+Copyright (c) 2001 Agere Systems   All rights reserved.
+Copyright (c) 2002-2024 Lattice Semiconductor Corporation,  All rights reserved.
+
+Report Information
+------------------
+Command line:    trce -v 10 -gt -sethld -sp 6 -sphld m -o Projeto_impl1.twr -gui Projeto_impl1.ncd Projeto_impl1.prf 
+Design file:     projeto_impl1.ncd
+Preference file: projeto_impl1.prf
+Device,speed:    LFE5U-45F,6
+Report level:    verbose report, limited to 10 items per preference
+--------------------------------------------------------------------------------
+
+BLOCK ASYNCPATHS
+--------------------------------------------------------------------------------
+
+
+
+================================================================================
+Preference: FREQUENCY PORT "clk_i" 25.000000 MHz ;
+            3955 items scored, 0 timing errors detected.
+--------------------------------------------------------------------------------
+
+
+Passed: The following path meets requirements by 33.138ns
+
+ Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
+
+   Source:         DP16KD     Port           Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0(ASIC)  (from clk_i_c +)
+   Destination:    FF         Data in        Gen_NCOs.8.NCO_inst/sine_lut_I/sine[13]  (to clk_i_c +)
+
+   Delay:               7.022ns  (83.2% logic, 16.8% route), 2 logic levels.
+
+ Constraint Details:
+
+      7.022ns physical path delay Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0 to Gen_NCOs.8.NCO_inst/sine_lut_I/SLICE_353 meets
+     40.000ns delay constraint less
+      0.100ns skew and
+     -0.260ns DIN_SET requirement (totaling 40.160ns) by 33.138ns
+
+ Physical Path Details:
+
+      Data path Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0 to Gen_NCOs.8.NCO_inst/sine_lut_I/SLICE_353:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+C2Q_DEL     ---     5.609 *R_R58C37.CLKA to *_R58C37.DOA13 Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0 (from clk_i_c)
+ROUTE         1     1.177 *_R58C37.DOA13 to     R56C40B.B0 Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0_DOA13
+CTOF_DEL    ---     0.236     R56C40B.B0 to     R56C40B.F0 Gen_NCOs.8.NCO_inst/sine_lut_I/SLICE_353
+ROUTE         1     0.000     R56C40B.F0 to    R56C40B.DI0 Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2[13] (to clk_i_c)
+                  --------
+                    7.022   (83.2% logic, 16.8% route), 2 logic levels.
+
+ Clock Skew Details: 
+
+      Source Clock Path clk_i to Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE       225     2.727       P3.PADDI to *R_R58C37.CLKA clk_i_c
+                  --------
+                    2.727   (0.0% logic, 100.0% route), 0 logic levels.
+
+      Destination Clock Path clk_i to Gen_NCOs.8.NCO_inst/sine_lut_I/SLICE_353:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE       225     2.627       P3.PADDI to    R56C40B.CLK clk_i_c
+                  --------
+                    2.627   (0.0% logic, 100.0% route), 0 logic levels.
+
+
+Passed: The following path meets requirements by 33.144ns
+
+ Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
+
+   Source:         DP16KD     Port           Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0(ASIC)  (from clk_i_c +)
+   Destination:    FF         Data in        Gen_NCOs.8.NCO_inst/sine_lut_I/sine[11]  (to clk_i_c +)
+
+   Delay:               7.022ns  (83.2% logic, 16.8% route), 2 logic levels.
+
+ Constraint Details:
+
+      7.022ns physical path delay Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0 to Gen_NCOs.8.NCO_inst/sine_lut_I/SLICE_358 meets
+     40.000ns delay constraint less
+      0.100ns skew and
+     -0.266ns DIN_SET requirement (totaling 40.166ns) by 33.144ns
+
+ Physical Path Details:
+
+      Data path Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0 to Gen_NCOs.8.NCO_inst/sine_lut_I/SLICE_358:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+C2Q_DEL     ---     5.609 *R_R58C37.CLKA to *_R58C37.DOA11 Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0 (from clk_i_c)
+ROUTE         1     1.177 *_R58C37.DOA11 to     R57C40C.B1 Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0_DOA11
+CTOF_DEL    ---     0.236     R57C40C.B1 to     R57C40C.F1 Gen_NCOs.8.NCO_inst/sine_lut_I/SLICE_358
+ROUTE         1     0.000     R57C40C.F1 to    R57C40C.DI1 Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2[11] (to clk_i_c)
+                  --------
+                    7.022   (83.2% logic, 16.8% route), 2 logic levels.
+
+ Clock Skew Details: 
+
+      Source Clock Path clk_i to Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE       225     2.727       P3.PADDI to *R_R58C37.CLKA clk_i_c
+                  --------
+                    2.727   (0.0% logic, 100.0% route), 0 logic levels.
+
+      Destination Clock Path clk_i to Gen_NCOs.8.NCO_inst/sine_lut_I/SLICE_358:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE       225     2.627       P3.PADDI to    R57C40C.CLK clk_i_c
+                  --------
+                    2.627   (0.0% logic, 100.0% route), 0 logic levels.
+
+
+Passed: The following path meets requirements by 33.211ns
+
+ Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
+
+   Source:         DP16KD     Port           Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0(ASIC)  (from clk_i_c +)
+   Destination:    FF         Data in        Gen_NCOs.8.NCO_inst/sine_lut_I/sine[7]  (to clk_i_c +)
+
+   Delay:               6.955ns  (84.0% logic, 16.0% route), 2 logic levels.
+
+ Constraint Details:
+
+      6.955ns physical path delay Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0 to Gen_NCOs.8.NCO_inst/sine_lut_I/SLICE_356 meets
+     40.000ns delay constraint less
+      0.100ns skew and
+     -0.266ns DIN_SET requirement (totaling 40.166ns) by 33.211ns
+
+ Physical Path Details:
+
+      Data path Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0 to Gen_NCOs.8.NCO_inst/sine_lut_I/SLICE_356:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+C2Q_DEL     ---     5.609 *R_R58C37.CLKA to *R_R58C37.DOA7 Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0 (from clk_i_c)
+ROUTE         1     1.110 *R_R58C37.DOA7 to     R57C40A.A1 Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0_DOA7
+CTOF_DEL    ---     0.236     R57C40A.A1 to     R57C40A.F1 Gen_NCOs.8.NCO_inst/sine_lut_I/SLICE_356
+ROUTE         1     0.000     R57C40A.F1 to    R57C40A.DI1 Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2[7] (to clk_i_c)
+                  --------
+                    6.955   (84.0% logic, 16.0% route), 2 logic levels.
+
+ Clock Skew Details: 
+
+      Source Clock Path clk_i to Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE       225     2.727       P3.PADDI to *R_R58C37.CLKA clk_i_c
+                  --------
+                    2.727   (0.0% logic, 100.0% route), 0 logic levels.
+
+      Destination Clock Path clk_i to Gen_NCOs.8.NCO_inst/sine_lut_I/SLICE_356:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE       225     2.627       P3.PADDI to    R57C40A.CLK clk_i_c
+                  --------
+                    2.627   (0.0% logic, 100.0% route), 0 logic levels.
+
+
+Passed: The following path meets requirements by 33.213ns
+
+ Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
+
+   Source:         DP16KD     Port           Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0(ASIC)  (from clk_i_c +)
+   Destination:    FF         Data in        Gen_NCOs.8.NCO_inst/sine_lut_I/sine[1]  (to clk_i_c +)
+
+   Delay:               6.947ns  (84.1% logic, 15.9% route), 2 logic levels.
+
+ Constraint Details:
+
+      6.947ns physical path delay Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0 to Gen_NCOs.8.NCO_inst/sine_lut_I/SLICE_347 meets
+     40.000ns delay constraint less
+      0.100ns skew and
+     -0.260ns DIN_SET requirement (totaling 40.160ns) by 33.213ns
+
+ Physical Path Details:
+
+      Data path Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0 to Gen_NCOs.8.NCO_inst/sine_lut_I/SLICE_347:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+C2Q_DEL     ---     5.609 *R_R58C37.CLKA to *R_R58C37.DOA1 Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0 (from clk_i_c)
+ROUTE         1     1.102 *R_R58C37.DOA1 to     R56C39D.B0 Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0_DOA1
+CTOF_DEL    ---     0.236     R56C39D.B0 to     R56C39D.F0 Gen_NCOs.8.NCO_inst/sine_lut_I/SLICE_347
+ROUTE         1     0.000     R56C39D.F0 to    R56C39D.DI0 Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2[1] (to clk_i_c)
+                  --------
+                    6.947   (84.1% logic, 15.9% route), 2 logic levels.
+
+ Clock Skew Details: 
+
+      Source Clock Path clk_i to Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE       225     2.727       P3.PADDI to *R_R58C37.CLKA clk_i_c
+                  --------
+                    2.727   (0.0% logic, 100.0% route), 0 logic levels.
+
+      Destination Clock Path clk_i to Gen_NCOs.8.NCO_inst/sine_lut_I/SLICE_347:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE       225     2.627       P3.PADDI to    R56C39D.CLK clk_i_c
+                  --------
+                    2.627   (0.0% logic, 100.0% route), 0 logic levels.
+
+
+Passed: The following path meets requirements by 33.219ns
+
+ Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
+
+   Source:         DP16KD     Port           Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0(ASIC)  (from clk_i_c +)
+   Destination:    FF         Data in        Gen_NCOs.8.NCO_inst/sine_lut_I/sine[3]  (to clk_i_c +)
+
+   Delay:               6.947ns  (84.1% logic, 15.9% route), 2 logic levels.
+
+ Constraint Details:
+
+      6.947ns physical path delay Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0 to Gen_NCOs.8.NCO_inst/sine_lut_I/SLICE_354 meets
+     40.000ns delay constraint less
+      0.100ns skew and
+     -0.266ns DIN_SET requirement (totaling 40.166ns) by 33.219ns
+
+ Physical Path Details:
+
+      Data path Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0 to Gen_NCOs.8.NCO_inst/sine_lut_I/SLICE_354:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+C2Q_DEL     ---     5.609 *R_R58C37.CLKA to *R_R58C37.DOA3 Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0 (from clk_i_c)
+ROUTE         1     1.102 *R_R58C37.DOA3 to     R56C40D.B1 Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0_DOA3
+CTOF_DEL    ---     0.236     R56C40D.B1 to     R56C40D.F1 Gen_NCOs.8.NCO_inst/sine_lut_I/SLICE_354
+ROUTE         1     0.000     R56C40D.F1 to    R56C40D.DI1 Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2[3] (to clk_i_c)
+                  --------
+                    6.947   (84.1% logic, 15.9% route), 2 logic levels.
+
+ Clock Skew Details: 
+
+      Source Clock Path clk_i to Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE       225     2.727       P3.PADDI to *R_R58C37.CLKA clk_i_c
+                  --------
+                    2.727   (0.0% logic, 100.0% route), 0 logic levels.
+
+      Destination Clock Path clk_i to Gen_NCOs.8.NCO_inst/sine_lut_I/SLICE_354:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE       225     2.627       P3.PADDI to    R56C40D.CLK clk_i_c
+                  --------
+                    2.627   (0.0% logic, 100.0% route), 0 logic levels.
+
+
+Passed: The following path meets requirements by 33.219ns
+
+ Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
+
+   Source:         DP16KD     Port           Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0(ASIC)  (from clk_i_c +)
+   Destination:    FF         Data in        Gen_NCOs.8.NCO_inst/sine_lut_I/sine[9]  (to clk_i_c +)
+
+   Delay:               6.947ns  (84.1% logic, 15.9% route), 2 logic levels.
+
+ Constraint Details:
+
+      6.947ns physical path delay Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0 to Gen_NCOs.8.NCO_inst/sine_lut_I/SLICE_357 meets
+     40.000ns delay constraint less
+      0.100ns skew and
+     -0.266ns DIN_SET requirement (totaling 40.166ns) by 33.219ns
+
+ Physical Path Details:
+
+      Data path Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0 to Gen_NCOs.8.NCO_inst/sine_lut_I/SLICE_357:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+C2Q_DEL     ---     5.609 *R_R58C37.CLKA to *R_R58C37.DOA9 Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0 (from clk_i_c)
+ROUTE         1     1.102 *R_R58C37.DOA9 to     R56C39C.B1 Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0_DOA9
+CTOF_DEL    ---     0.236     R56C39C.B1 to     R56C39C.F1 Gen_NCOs.8.NCO_inst/sine_lut_I/SLICE_357
+ROUTE         1     0.000     R56C39C.F1 to    R56C39C.DI1 Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2[9] (to clk_i_c)
+                  --------
+                    6.947   (84.1% logic, 15.9% route), 2 logic levels.
+
+ Clock Skew Details: 
+
+      Source Clock Path clk_i to Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE       225     2.727       P3.PADDI to *R_R58C37.CLKA clk_i_c
+                  --------
+                    2.727   (0.0% logic, 100.0% route), 0 logic levels.
+
+      Destination Clock Path clk_i to Gen_NCOs.8.NCO_inst/sine_lut_I/SLICE_357:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE       225     2.627       P3.PADDI to    R56C39C.CLK clk_i_c
+                  --------
+                    2.627   (0.0% logic, 100.0% route), 0 logic levels.
+
+
+Passed: The following path meets requirements by 33.219ns
+
+ Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
+
+   Source:         DP16KD     Port           Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0(ASIC)  (from clk_i_c +)
+   Destination:    FF         Data in        Gen_NCOs.8.NCO_inst/sine_lut_I/sine[5]  (to clk_i_c +)
+
+   Delay:               6.947ns  (84.1% logic, 15.9% route), 2 logic levels.
+
+ Constraint Details:
+
+      6.947ns physical path delay Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0 to Gen_NCOs.8.NCO_inst/sine_lut_I/SLICE_355 meets
+     40.000ns delay constraint less
+      0.100ns skew and
+     -0.266ns DIN_SET requirement (totaling 40.166ns) by 33.219ns
+
+ Physical Path Details:
+
+      Data path Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0 to Gen_NCOs.8.NCO_inst/sine_lut_I/SLICE_355:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+C2Q_DEL     ---     5.609 *R_R58C37.CLKA to *R_R58C37.DOA5 Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0 (from clk_i_c)
+ROUTE         1     1.102 *R_R58C37.DOA5 to     R56C40A.B1 Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0_DOA5
+CTOF_DEL    ---     0.236     R56C40A.B1 to     R56C40A.F1 Gen_NCOs.8.NCO_inst/sine_lut_I/SLICE_355
+ROUTE         1     0.000     R56C40A.F1 to    R56C40A.DI1 Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2[5] (to clk_i_c)
+                  --------
+                    6.947   (84.1% logic, 15.9% route), 2 logic levels.
+
+ Clock Skew Details: 
+
+      Source Clock Path clk_i to Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE       225     2.727       P3.PADDI to *R_R58C37.CLKA clk_i_c
+                  --------
+                    2.727   (0.0% logic, 100.0% route), 0 logic levels.
+
+      Destination Clock Path clk_i to Gen_NCOs.8.NCO_inst/sine_lut_I/SLICE_355:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE       225     2.627       P3.PADDI to    R56C40A.CLK clk_i_c
+                  --------
+                    2.627   (0.0% logic, 100.0% route), 0 logic levels.
+
+
+Passed: The following path meets requirements by 33.389ns
+
+ Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
+
+   Source:         DP16KD     Port           Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0(ASIC)  (from clk_i_c +)
+   Destination:    FF         Data in        Gen_NCOs.8.NCO_inst/sine_lut_I/sine[2]  (to clk_i_c +)
+
+   Delay:               6.771ns  (86.3% logic, 13.7% route), 2 logic levels.
+
+ Constraint Details:
+
+      6.771ns physical path delay Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0 to Gen_NCOs.8.NCO_inst/sine_lut_I/SLICE_354 meets
+     40.000ns delay constraint less
+      0.100ns skew and
+     -0.260ns DIN_SET requirement (totaling 40.160ns) by 33.389ns
+
+ Physical Path Details:
+
+      Data path Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0 to Gen_NCOs.8.NCO_inst/sine_lut_I/SLICE_354:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+C2Q_DEL     ---     5.609 *R_R58C37.CLKA to *R_R58C37.DOA2 Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0 (from clk_i_c)
+ROUTE         1     0.926 *R_R58C37.DOA2 to     R56C40D.C0 Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0_DOA2
+CTOF_DEL    ---     0.236     R56C40D.C0 to     R56C40D.F0 Gen_NCOs.8.NCO_inst/sine_lut_I/SLICE_354
+ROUTE         1     0.000     R56C40D.F0 to    R56C40D.DI0 Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2[2] (to clk_i_c)
+                  --------
+                    6.771   (86.3% logic, 13.7% route), 2 logic levels.
+
+ Clock Skew Details: 
+
+      Source Clock Path clk_i to Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE       225     2.727       P3.PADDI to *R_R58C37.CLKA clk_i_c
+                  --------
+                    2.727   (0.0% logic, 100.0% route), 0 logic levels.
+
+      Destination Clock Path clk_i to Gen_NCOs.8.NCO_inst/sine_lut_I/SLICE_354:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE       225     2.627       P3.PADDI to    R56C40D.CLK clk_i_c
+                  --------
+                    2.627   (0.0% logic, 100.0% route), 0 logic levels.
+
+
+Passed: The following path meets requirements by 33.389ns
+
+ Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
+
+   Source:         DP16KD     Port           Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0(ASIC)  (from clk_i_c +)
+   Destination:    FF         Data in        Gen_NCOs.8.NCO_inst/sine_lut_I/sine[0]  (to clk_i_c +)
+
+   Delay:               6.771ns  (86.3% logic, 13.7% route), 2 logic levels.
+
+ Constraint Details:
+
+      6.771ns physical path delay Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0 to Gen_NCOs.8.NCO_inst/sine_lut_I/SLICE_386 meets
+     40.000ns delay constraint less
+      0.100ns skew and
+     -0.260ns DIN_SET requirement (totaling 40.160ns) by 33.389ns
+
+ Physical Path Details:
+
+      Data path Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0 to Gen_NCOs.8.NCO_inst/sine_lut_I/SLICE_386:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+C2Q_DEL     ---     5.609 *R_R58C37.CLKA to *R_R58C37.DOA0 Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0 (from clk_i_c)
+ROUTE         1     0.926 *R_R58C37.DOA0 to     R57C39C.C0 Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0_DOA0
+CTOF_DEL    ---     0.236     R57C39C.C0 to     R57C39C.F0 Gen_NCOs.8.NCO_inst/sine_lut_I/SLICE_386
+ROUTE         1     0.000     R57C39C.F0 to    R57C39C.DI0 Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2[0] (to clk_i_c)
+                  --------
+                    6.771   (86.3% logic, 13.7% route), 2 logic levels.
+
+ Clock Skew Details: 
+
+      Source Clock Path clk_i to Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE       225     2.727       P3.PADDI to *R_R58C37.CLKA clk_i_c
+                  --------
+                    2.727   (0.0% logic, 100.0% route), 0 logic levels.
+
+      Destination Clock Path clk_i to Gen_NCOs.8.NCO_inst/sine_lut_I/SLICE_386:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE       225     2.627       P3.PADDI to    R57C39C.CLK clk_i_c
+                  --------
+                    2.627   (0.0% logic, 100.0% route), 0 logic levels.
+
+
+Passed: The following path meets requirements by 33.389ns
+
+ Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
+
+   Source:         DP16KD     Port           Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0(ASIC)  (from clk_i_c +)
+   Destination:    FF         Data in        Gen_NCOs.8.NCO_inst/sine_lut_I/sine[6]  (to clk_i_c +)
+
+   Delay:               6.771ns  (86.3% logic, 13.7% route), 2 logic levels.
+
+ Constraint Details:
+
+      6.771ns physical path delay Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0 to Gen_NCOs.8.NCO_inst/sine_lut_I/SLICE_356 meets
+     40.000ns delay constraint less
+      0.100ns skew and
+     -0.260ns DIN_SET requirement (totaling 40.160ns) by 33.389ns
+
+ Physical Path Details:
+
+      Data path Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0 to Gen_NCOs.8.NCO_inst/sine_lut_I/SLICE_356:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+C2Q_DEL     ---     5.609 *R_R58C37.CLKA to *R_R58C37.DOA6 Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0 (from clk_i_c)
+ROUTE         1     0.926 *R_R58C37.DOA6 to     R57C40A.C0 Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0_DOA6
+CTOF_DEL    ---     0.236     R57C40A.C0 to     R57C40A.F0 Gen_NCOs.8.NCO_inst/sine_lut_I/SLICE_356
+ROUTE         1     0.000     R57C40A.F0 to    R57C40A.DI0 Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2[6] (to clk_i_c)
+                  --------
+                    6.771   (86.3% logic, 13.7% route), 2 logic levels.
+
+ Clock Skew Details: 
+
+      Source Clock Path clk_i to Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE       225     2.727       P3.PADDI to *R_R58C37.CLKA clk_i_c
+                  --------
+                    2.727   (0.0% logic, 100.0% route), 0 logic levels.
+
+      Destination Clock Path clk_i to Gen_NCOs.8.NCO_inst/sine_lut_I/SLICE_356:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE       225     2.627       P3.PADDI to    R57C40A.CLK clk_i_c
+                  --------
+                    2.627   (0.0% logic, 100.0% route), 0 logic levels.
+
+Report:  145.730MHz is the maximum frequency for this preference.
+
+Report Summary
+--------------
+----------------------------------------------------------------------------
+Preference                              |   Constraint|       Actual|Levels
+----------------------------------------------------------------------------
+                                        |             |             |
+FREQUENCY PORT "clk_i" 25.000000 MHz ;  |   25.000 MHz|  145.730 MHz|   2  
+                                        |             |             |
+----------------------------------------------------------------------------
+
+
+All preferences were met.
+
+
+Clock Domains Analysis
+------------------------
+
+Found 1 clocks:
+
+Clock Domain: clk_i_c   Source: clk_i.PAD   Loads: 225
+   Covered under: FREQUENCY PORT "clk_i" 25.000000 MHz ;
+
+
+Timing summary (Setup):
+---------------
+
+Timing errors: 0  Score: 0
+Cumulative negative slack: 0
+
+Constraints cover 3955 paths, 1 nets, and 3975 connections (84.79% coverage)
+
+--------------------------------------------------------------------------------
+Lattice TRACE Report - Hold, Version Diamond (64-bit) 3.14.0.75.2
+Wed Oct 22 20:41:02 2025
+
+Copyright (c) 1991-1994 by NeoCAD Inc. All rights reserved.
+Copyright (c) 1995 AT&T Corp.   All rights reserved.
+Copyright (c) 1995-2001 Lucent Technologies Inc.  All rights reserved.
+Copyright (c) 2001 Agere Systems   All rights reserved.
+Copyright (c) 2002-2024 Lattice Semiconductor Corporation,  All rights reserved.
+
+Report Information
+------------------
+Command line:    trce -v 10 -gt -sethld -sp 6 -sphld m -o Projeto_impl1.twr -gui Projeto_impl1.ncd Projeto_impl1.prf 
+Design file:     projeto_impl1.ncd
+Preference file: projeto_impl1.prf
+Device,speed:    LFE5U-45F,m
+Report level:    verbose report, limited to 10 items per preference
+--------------------------------------------------------------------------------
+
+BLOCK ASYNCPATHS
+--------------------------------------------------------------------------------
+
+
+
+================================================================================
+Preference: FREQUENCY PORT "clk_i" 25.000000 MHz ;
+            3955 items scored, 0 timing errors detected.
+--------------------------------------------------------------------------------
+
+
+Passed: The following path meets requirements by 0.176ns
+
+ Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
+
+   Source:         FF         Q              Gen_NCOs.3.NCO_inst/phase_acc[7]  (from clk_i_c +)
+   Destination:    FF         Data in        Gen_NCOs.3.NCO_inst/phase[7]  (to clk_i_c +)
+
+   Delay:               0.294ns  (55.4% logic, 44.6% route), 1 logic levels.
+
+ Constraint Details:
+
+      0.294ns physical path delay Gen_NCOs.3.NCO_inst/SLICE_267 to Gen_NCOs.3.NCO_inst/SLICE_264 meets
+      0.118ns M_HLD and
+      0.000ns delay constraint less
+      0.000ns skew requirement (totaling 0.118ns) by 0.176ns
+
+ Physical Path Details:
+
+      Data path Gen_NCOs.3.NCO_inst/SLICE_267 to Gen_NCOs.3.NCO_inst/SLICE_264:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+REG_DEL     ---     0.163    R61C46D.CLK to     R61C46D.Q1 Gen_NCOs.3.NCO_inst/SLICE_267 (from clk_i_c)
+ROUTE         2     0.131     R61C46D.Q1 to     R61C46A.M0 Gen_NCOs.3.NCO_inst/phase_acc[7] (to clk_i_c)
+                  --------
+                    0.294   (55.4% logic, 44.6% route), 1 logic levels.
+
+ Clock Skew Details: 
+
+      Source Clock Path clk_i to Gen_NCOs.3.NCO_inst/SLICE_267:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE       225     0.787       P3.PADDI to    R61C46D.CLK clk_i_c
+                  --------
+                    0.787   (0.0% logic, 100.0% route), 0 logic levels.
+
+      Destination Clock Path clk_i to Gen_NCOs.3.NCO_inst/SLICE_264:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE       225     0.787       P3.PADDI to    R61C46A.CLK clk_i_c
+                  --------
+                    0.787   (0.0% logic, 100.0% route), 0 logic levels.
+
+
+Passed: The following path meets requirements by 0.177ns
+
+ Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
+
+   Source:         FF         Q              Gen_NCOs.1.NCO_inst/phase_acc[7]  (from clk_i_c +)
+   Destination:    FF         Data in        Gen_NCOs.1.NCO_inst/phase[7]  (to clk_i_c +)
+
+   Delay:               0.295ns  (55.6% logic, 44.4% route), 1 logic levels.
+
+ Constraint Details:
+
+      0.295ns physical path delay Gen_NCOs.1.NCO_inst/SLICE_230 to Gen_NCOs.1.NCO_inst/SLICE_226 meets
+      0.118ns M_HLD and
+      0.000ns delay constraint less
+      0.000ns skew requirement (totaling 0.118ns) by 0.177ns
+
+ Physical Path Details:
+
+      Data path Gen_NCOs.1.NCO_inst/SLICE_230 to Gen_NCOs.1.NCO_inst/SLICE_226:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+REG_DEL     ---     0.164    R55C34D.CLK to     R55C34D.Q0 Gen_NCOs.1.NCO_inst/SLICE_230 (from clk_i_c)
+ROUTE         2     0.131     R55C34D.Q0 to     R55C34C.M1 Gen_NCOs.1.NCO_inst/phase_acc[7] (to clk_i_c)
+                  --------
+                    0.295   (55.6% logic, 44.4% route), 1 logic levels.
+
+ Clock Skew Details: 
+
+      Source Clock Path clk_i to Gen_NCOs.1.NCO_inst/SLICE_230:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE       225     0.787       P3.PADDI to    R55C34D.CLK clk_i_c
+                  --------
+                    0.787   (0.0% logic, 100.0% route), 0 logic levels.
+
+      Destination Clock Path clk_i to Gen_NCOs.1.NCO_inst/SLICE_226:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE       225     0.787       P3.PADDI to    R55C34C.CLK clk_i_c
+                  --------
+                    0.787   (0.0% logic, 100.0% route), 0 logic levels.
+
+
+Passed: The following path meets requirements by 0.177ns
+
+ Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
+
+   Source:         FF         Q              btn_extreme_raw[1]  (from clk_i_c +)
+   Destination:    FF         Data in        btn_extreme_raw[2]  (to clk_i_c +)
+
+   Delay:               0.295ns  (55.6% logic, 44.4% route), 1 logic levels.
+
+ Constraint Details:
+
+      0.295ns physical path delay SLICE_362 to SLICE_362 meets
+      0.118ns M_HLD and
+      0.000ns delay constraint less
+      0.000ns skew requirement (totaling 0.118ns) by 0.177ns
+
+ Physical Path Details:
+
+      Data path SLICE_362 to SLICE_362:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+REG_DEL     ---     0.164    R43C71B.CLK to     R43C71B.Q0 SLICE_362 (from clk_i_c)
+ROUTE         2     0.131     R43C71B.Q0 to     R43C71B.M1 btn_extreme_raw[1] (to clk_i_c)
+                  --------
+                    0.295   (55.6% logic, 44.4% route), 1 logic levels.
+
+ Clock Skew Details: 
+
+      Source Clock Path clk_i to SLICE_362:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE       225     0.787       P3.PADDI to    R43C71B.CLK clk_i_c
+                  --------
+                    0.787   (0.0% logic, 100.0% route), 0 logic levels.
+
+      Destination Clock Path clk_i to SLICE_362:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE       225     0.787       P3.PADDI to    R43C71B.CLK clk_i_c
+                  --------
+                    0.787   (0.0% logic, 100.0% route), 0 logic levels.
+
+
+Passed: The following path meets requirements by 0.177ns
+
+ Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
+
+   Source:         FF         Q              btn_freq_raw[1]  (from clk_i_c +)
+   Destination:    FF         Data in        btn_freq_raw[2]  (to clk_i_c +)
+
+   Delay:               0.295ns  (55.6% logic, 44.4% route), 1 logic levels.
+
+ Constraint Details:
+
+      0.295ns physical path delay SLICE_365 to SLICE_365 meets
+      0.118ns M_HLD and
+      0.000ns delay constraint less
+      0.000ns skew requirement (totaling 0.118ns) by 0.177ns
+
+ Physical Path Details:
+
+      Data path SLICE_365 to SLICE_365:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+REG_DEL     ---     0.164    R57C19A.CLK to     R57C19A.Q0 SLICE_365 (from clk_i_c)
+ROUTE         2     0.131     R57C19A.Q0 to     R57C19A.M1 btn_freq_raw[1] (to clk_i_c)
+                  --------
+                    0.295   (55.6% logic, 44.4% route), 1 logic levels.
+
+ Clock Skew Details: 
+
+      Source Clock Path clk_i to SLICE_365:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE       225     0.787       P3.PADDI to    R57C19A.CLK clk_i_c
+                  --------
+                    0.787   (0.0% logic, 100.0% route), 0 logic levels.
+
+      Destination Clock Path clk_i to SLICE_365:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE       225     0.787       P3.PADDI to    R57C19A.CLK clk_i_c
+                  --------
+                    0.787   (0.0% logic, 100.0% route), 0 logic levels.
+
+
+Passed: The following path meets requirements by 0.178ns
+
+ Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
+
+   Source:         FF         Q              Gen_NCOs.7.NCO_inst/phase_acc[6]  (from clk_i_c +)
+   Destination:    FF         Data in        Gen_NCOs.7.NCO_inst/phase_acc[6]  (to clk_i_c +)
+
+   Delay:               0.297ns  (80.8% logic, 19.2% route), 2 logic levels.
+
+ Constraint Details:
+
+      0.297ns physical path delay Gen_NCOs.7.NCO_inst/SLICE_335 to Gen_NCOs.7.NCO_inst/SLICE_335 meets
+      0.119ns DIN_HLD and
+      0.000ns delay constraint less
+      0.000ns skew requirement (totaling 0.119ns) by 0.178ns
+
+ Physical Path Details:
+
+      Data path Gen_NCOs.7.NCO_inst/SLICE_335 to Gen_NCOs.7.NCO_inst/SLICE_335:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+REG_DEL     ---     0.164    R53C48A.CLK to     R53C48A.Q0 Gen_NCOs.7.NCO_inst/SLICE_335 (from clk_i_c)
+ROUTE         3     0.057     R53C48A.Q0 to     R53C48A.D0 Gen_NCOs.7.NCO_inst/ANB2
+CTOF_DEL    ---     0.076     R53C48A.D0 to     R53C48A.F0 Gen_NCOs.7.NCO_inst/SLICE_335
+ROUTE         1     0.000     R53C48A.F0 to    R53C48A.DI0 Gen_NCOs.7.NCO_inst/N_39_i_i (to clk_i_c)
+                  --------
+                    0.297   (80.8% logic, 19.2% route), 2 logic levels.
+
+ Clock Skew Details: 
+
+      Source Clock Path clk_i to Gen_NCOs.7.NCO_inst/SLICE_335:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE       225     0.787       P3.PADDI to    R53C48A.CLK clk_i_c
+                  --------
+                    0.787   (0.0% logic, 100.0% route), 0 logic levels.
+
+      Destination Clock Path clk_i to Gen_NCOs.7.NCO_inst/SLICE_335:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE       225     0.787       P3.PADDI to    R53C48A.CLK clk_i_c
+                  --------
+                    0.787   (0.0% logic, 100.0% route), 0 logic levels.
+
+
+Passed: The following path meets requirements by 0.178ns
+
+ Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
+
+   Source:         FF         Q              Gen_NCOs.1.NCO_inst/phase_acc[2]  (from clk_i_c +)
+   Destination:    FF         Data in        Gen_NCOs.1.NCO_inst/phase_acc[2]  (to clk_i_c +)
+
+   Delay:               0.297ns  (80.8% logic, 19.2% route), 2 logic levels.
+
+ Constraint Details:
+
+      0.297ns physical path delay Gen_NCOs.1.NCO_inst/SLICE_227 to Gen_NCOs.1.NCO_inst/SLICE_227 meets
+      0.119ns DIN_HLD and
+      0.000ns delay constraint less
+      0.000ns skew requirement (totaling 0.119ns) by 0.178ns
+
+ Physical Path Details:
+
+      Data path Gen_NCOs.1.NCO_inst/SLICE_227 to Gen_NCOs.1.NCO_inst/SLICE_227:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+REG_DEL     ---     0.164    R54C34A.CLK to     R54C34A.Q0 Gen_NCOs.1.NCO_inst/SLICE_227 (from clk_i_c)
+ROUTE         6     0.057     R54C34A.Q0 to     R54C34A.D0 Gen_NCOs.1.NCO_inst/phase_acc[2]
+CTOF_DEL    ---     0.076     R54C34A.D0 to     R54C34A.F0 Gen_NCOs.1.NCO_inst/SLICE_227
+ROUTE         1     0.000     R54C34A.F0 to    R54C34A.DI0 Gen_NCOs.1.NCO_inst/phase_acc_0_0[2] (to clk_i_c)
+                  --------
+                    0.297   (80.8% logic, 19.2% route), 2 logic levels.
+
+ Clock Skew Details: 
+
+      Source Clock Path clk_i to Gen_NCOs.1.NCO_inst/SLICE_227:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE       225     0.787       P3.PADDI to    R54C34A.CLK clk_i_c
+                  --------
+                    0.787   (0.0% logic, 100.0% route), 0 logic levels.
+
+      Destination Clock Path clk_i to Gen_NCOs.1.NCO_inst/SLICE_227:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE       225     0.787       P3.PADDI to    R54C34A.CLK clk_i_c
+                  --------
+                    0.787   (0.0% logic, 100.0% route), 0 logic levels.
+
+
+Passed: The following path meets requirements by 0.178ns
+
+ Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
+
+   Source:         FF         Q              Gen_NCOs.7.NCO_inst/phase_acc[7]  (from clk_i_c +)
+   Destination:    FF         Data in        Gen_NCOs.7.NCO_inst/phase[7]  (to clk_i_c +)
+
+   Delay:               0.296ns  (55.1% logic, 44.9% route), 1 logic levels.
+
+ Constraint Details:
+
+      0.296ns physical path delay Gen_NCOs.7.NCO_inst/SLICE_339 to Gen_NCOs.7.NCO_inst/SLICE_338 meets
+      0.118ns M_HLD and
+      0.000ns delay constraint less
+      0.000ns skew requirement (totaling 0.118ns) by 0.178ns
+
+ Physical Path Details:
+
+      Data path Gen_NCOs.7.NCO_inst/SLICE_339 to Gen_NCOs.7.NCO_inst/SLICE_338:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+REG_DEL     ---     0.163    R53C48D.CLK to     R53C48D.Q1 Gen_NCOs.7.NCO_inst/SLICE_339 (from clk_i_c)
+ROUTE         2     0.133     R53C48D.Q1 to     R53C48C.M1 Gen_NCOs.7.NCO_inst/phase_acc[7] (to clk_i_c)
+                  --------
+                    0.296   (55.1% logic, 44.9% route), 1 logic levels.
+
+ Clock Skew Details: 
+
+      Source Clock Path clk_i to Gen_NCOs.7.NCO_inst/SLICE_339:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE       225     0.787       P3.PADDI to    R53C48D.CLK clk_i_c
+                  --------
+                    0.787   (0.0% logic, 100.0% route), 0 logic levels.
+
+      Destination Clock Path clk_i to Gen_NCOs.7.NCO_inst/SLICE_338:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE       225     0.787       P3.PADDI to    R53C48C.CLK clk_i_c
+                  --------
+                    0.787   (0.0% logic, 100.0% route), 0 logic levels.
+
+
+Passed: The following path meets requirements by 0.178ns
+
+ Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
+
+   Source:         FF         Q              Gen_NCOs.2.NCO_inst/phase_acc[1]  (from clk_i_c +)
+   Destination:    FF         Data in        Gen_NCOs.2.NCO_inst/phase[1]  (to clk_i_c +)
+
+   Delay:               0.296ns  (55.4% logic, 44.6% route), 1 logic levels.
+
+ Constraint Details:
+
+      0.296ns physical path delay Gen_NCOs.2.NCO_inst/SLICE_248 to Gen_NCOs.2.NCO_inst/SLICE_244 meets
+      0.118ns M_HLD and
+      0.000ns delay constraint less
+      0.000ns skew requirement (totaling 0.118ns) by 0.178ns
+
+ Physical Path Details:
+
+      Data path Gen_NCOs.2.NCO_inst/SLICE_248 to Gen_NCOs.2.NCO_inst/SLICE_244:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+REG_DEL     ---     0.164    R56C52D.CLK to     R56C52D.Q0 Gen_NCOs.2.NCO_inst/SLICE_248 (from clk_i_c)
+ROUTE         3     0.132     R56C52D.Q0 to     R56C52A.M0 Gen_NCOs.2.NCO_inst/phase_acc[1] (to clk_i_c)
+                  --------
+                    0.296   (55.4% logic, 44.6% route), 1 logic levels.
+
+ Clock Skew Details: 
+
+      Source Clock Path clk_i to Gen_NCOs.2.NCO_inst/SLICE_248:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE       225     0.787       P3.PADDI to    R56C52D.CLK clk_i_c
+                  --------
+                    0.787   (0.0% logic, 100.0% route), 0 logic levels.
+
+      Destination Clock Path clk_i to Gen_NCOs.2.NCO_inst/SLICE_244:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE       225     0.787       P3.PADDI to    R56C52A.CLK clk_i_c
+                  --------
+                    0.787   (0.0% logic, 100.0% route), 0 logic levels.
+
+
+Passed: The following path meets requirements by 0.179ns
+
+ Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
+
+   Source:         FF         Q              Gen_NCOs.5.NCO_inst/phase_acc[3]  (from clk_i_c +)
+   Destination:    FF         Data in        Gen_NCOs.5.NCO_inst/phase_acc[3]  (to clk_i_c +)
+
+   Delay:               0.298ns  (80.5% logic, 19.5% route), 2 logic levels.
+
+ Constraint Details:
+
+      0.298ns physical path delay Gen_NCOs.5.NCO_inst/SLICE_301 to Gen_NCOs.5.NCO_inst/SLICE_301 meets
+      0.119ns DIN_HLD and
+      0.000ns delay constraint less
+      0.000ns skew requirement (totaling 0.119ns) by 0.179ns
+
+ Physical Path Details:
+
+      Data path Gen_NCOs.5.NCO_inst/SLICE_301 to Gen_NCOs.5.NCO_inst/SLICE_301:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+REG_DEL     ---     0.164    R50C30A.CLK to     R50C30A.Q0 Gen_NCOs.5.NCO_inst/SLICE_301 (from clk_i_c)
+ROUTE         5     0.058     R50C30A.Q0 to     R50C30A.D0 Gen_NCOs.5.NCO_inst/phase_acc[3]
+CTOF_DEL    ---     0.076     R50C30A.D0 to     R50C30A.F0 Gen_NCOs.5.NCO_inst/SLICE_301
+ROUTE         1     0.000     R50C30A.F0 to    R50C30A.DI0 Gen_NCOs.5.NCO_inst/un2_phase_acc[3] (to clk_i_c)
+                  --------
+                    0.298   (80.5% logic, 19.5% route), 2 logic levels.
+
+ Clock Skew Details: 
+
+      Source Clock Path clk_i to Gen_NCOs.5.NCO_inst/SLICE_301:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE       225     0.787       P3.PADDI to    R50C30A.CLK clk_i_c
+                  --------
+                    0.787   (0.0% logic, 100.0% route), 0 logic levels.
+
+      Destination Clock Path clk_i to Gen_NCOs.5.NCO_inst/SLICE_301:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE       225     0.787       P3.PADDI to    R50C30A.CLK clk_i_c
+                  --------
+                    0.787   (0.0% logic, 100.0% route), 0 logic levels.
+
+
+Passed: The following path meets requirements by 0.179ns
+
+ Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
+
+   Source:         FF         Q              Gen_NCOs.3.NCO_inst/phase_acc[3]  (from clk_i_c +)
+   Destination:    FF         Data in        Gen_NCOs.3.NCO_inst/phase_acc[3]  (to clk_i_c +)
+
+   Delay:               0.298ns  (80.5% logic, 19.5% route), 2 logic levels.
+
+ Constraint Details:
+
+      0.298ns physical path delay Gen_NCOs.3.NCO_inst/SLICE_265 to Gen_NCOs.3.NCO_inst/SLICE_265 meets
+      0.119ns DIN_HLD and
+      0.000ns delay constraint less
+      0.000ns skew requirement (totaling 0.119ns) by 0.179ns
+
+ Physical Path Details:
+
+      Data path Gen_NCOs.3.NCO_inst/SLICE_265 to Gen_NCOs.3.NCO_inst/SLICE_265:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+REG_DEL     ---     0.164    R62C46A.CLK to     R62C46A.Q0 Gen_NCOs.3.NCO_inst/SLICE_265 (from clk_i_c)
+ROUTE         6     0.058     R62C46A.Q0 to     R62C46A.D0 Gen_NCOs.3.NCO_inst/phase_acc[3]
+CTOF_DEL    ---     0.076     R62C46A.D0 to     R62C46A.F0 Gen_NCOs.3.NCO_inst/SLICE_265
+ROUTE         1     0.000     R62C46A.F0 to    R62C46A.DI0 Gen_NCOs.3.NCO_inst/phase_acc_0[3] (to clk_i_c)
+                  --------
+                    0.298   (80.5% logic, 19.5% route), 2 logic levels.
+
+ Clock Skew Details: 
+
+      Source Clock Path clk_i to Gen_NCOs.3.NCO_inst/SLICE_265:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE       225     0.787       P3.PADDI to    R62C46A.CLK clk_i_c
+                  --------
+                    0.787   (0.0% logic, 100.0% route), 0 logic levels.
+
+      Destination Clock Path clk_i to Gen_NCOs.3.NCO_inst/SLICE_265:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE       225     0.787       P3.PADDI to    R62C46A.CLK clk_i_c
+                  --------
+                    0.787   (0.0% logic, 100.0% route), 0 logic levels.
+
+Report Summary
+--------------
+----------------------------------------------------------------------------
+Preference(MIN Delays)                  |   Constraint|       Actual|Levels
+----------------------------------------------------------------------------
+                                        |             |             |
+FREQUENCY PORT "clk_i" 25.000000 MHz ;  |            -|            -|   1  
+                                        |             |             |
+----------------------------------------------------------------------------
+
+
+All preferences were met.
+
+
+Clock Domains Analysis
+------------------------
+
+Found 1 clocks:
+
+Clock Domain: clk_i_c   Source: clk_i.PAD   Loads: 225
+   Covered under: FREQUENCY PORT "clk_i" 25.000000 MHz ;
+
+
+Timing summary (Hold):
+---------------
+
+Timing errors: 0  Score: 0
+Cumulative negative slack: 0
+
+Constraints cover 3955 paths, 1 nets, and 3975 connections (84.79% coverage)
+
+
+
+Timing summary (Setup and Hold):
+---------------
+
+Timing errors: 0 (setup), 0 (hold)
+Score: 0 (setup), 0 (hold)
+Cumulative negative slack: 0 (0+0)
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+

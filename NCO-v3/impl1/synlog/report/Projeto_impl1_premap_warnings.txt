@@ -1,0 +1,2 @@
+@W: FX474 |User-specified initial value defined for some sequential elements which can prevent optimum synthesis results from being achieved. 
+@W: MT529 :"c:\users\admin\documents\nco-v3\src\sine_lut.vhd":28:8:28:9|Found inferred clock pwm_nco_demo|clk_i which controls 336 sequential elements including Gen_NCOs\.6\.NCO_inst.sine_lut_I.sine[13:0]. This clock has no specified timing constraint which may prevent conversion of gated or generated clocks and may adversely impact design performance. 

@@ -1,0 +1,886 @@
+<HTML>
+<HEAD><TITLE>Project Summary</TITLE>
+<STYLE TYPE="text/css">
+<!--
+ body,pre{    font-family:'Courier New', monospace;    color: #000000;    font-size:88%;    background-color: #ffffff;}h1 {    font-weight: bold;    margin-top: 24px;    margin-bottom: 10px;    border-bottom: 3px solid #000;    font-size: 1em;}h2 {    font-weight: bold;    margin-top: 18px;    margin-bottom: 5px;    font-size: 0.90em;}h3 {    font-weight: bold;    margin-top: 12px;    margin-bottom: 5px;    font-size: 0.80em;}p {    font-size:78%;}P.Table {    margin-top: 4px;    margin-bottom: 4px;    margin-right: 4px;    margin-left: 4px;}table{    border-width: 1px 1px 1px 1px;    border-style: solid solid solid solid;    border-color: black black black black;    border-collapse: collapse;}th {    font-weight:bold;    padding: 4px;    border-width: 1px 1px 1px 1px;    border-style: solid solid solid solid;    border-color: black black black black;    vertical-align:top;    text-align:left;    font-size:78%;}td {    padding: 4px;    border-width: 1px 1px 1px 1px;    border-style: solid solid solid solid;    border-color: black black black black;    vertical-align:top;    font-size:78%;}a {    color:#013C9A;    text-decoration:none;}a:visited {    color:#013C9A;}a:hover, a:active {    text-decoration:underline;    color:#5BAFD4;}.pass{background-color: #00ff00;}.fail{background-color: #ff0000;}.comment{    font-size: 90%;    font-style: italic;}
+-->
+</STYLE>
+</HEAD>
+<PRE><A name="Mrp"></A>
+         Lattice Mapping Report File for Design Module 'pwm_nco_demo'
+
+
+
+<A name="mrp_di"></A><B><U><big>Design Information</big></U></B>
+
+Command line:   map -a ECP5U -p LFE5U-45F -t CABGA381 -s 6 -oc Commercial
+     Projeto_impl1.ngd -o Projeto_impl1_map.ncd -pr Projeto_impl1.prf -mp
+     Projeto_impl1.mrp -lpf
+     C:/Users/Admin/Documents/NCO-v3/impl1/Projeto_impl1_synplify.lpf -lpf
+     C:/Users/Admin/Documents/NCO-v3/nco.lpf -gui 
+Target Vendor:  LATTICE
+Target Device:  LFE5U-45FCABGA381
+Target Performance:   6
+Mapper:  sa5p00,  version:  Diamond (64-bit) 3.14.0.75.2
+Mapped on:  10/22/25  20:40:46
+
+
+<A name="mrp_ds"></A><B><U><big>Design Summary</big></U></B>
+   Number of registers:    305 out of 44457 (1%)
+      PFU registers:          303 out of 43848 (1%)
+      PIO registers:            2 out of   609 (0%)
+   Number of SLICEs:       595 out of 21924 (3%)
+      SLICEs as Logic/ROM:    595 out of 21924 (3%)
+      SLICEs as RAM:            0 out of 16443 (0%)
+      SLICEs as Carry:        203 out of 21924 (1%)
+   Number of LUT4s:        1071 out of 43848 (2%)
+      Number used as logic LUTs:        665
+      Number used as distributed RAM:     0
+      Number used as ripple logic:      406
+      Number used as shift registers:     0
+   Number of PIO sites used: 13 out of 203 (6%)
+   Number of block RAMs:  1 out of 108 (1%)
+   Number of GSRs:  1 out of 1 (100%)
+   JTAG used :      No
+   Readback used :  No
+   Oscillator used :  No
+   Startup used :   No
+   DTR used :   No
+   Number of Dynamic Bank Controller (BCINRD):  0 out of 4 (0%)
+   Number of Dynamic Bank Controller (BCLVDSOB):  0 out of 4 (0%)
+   Number of DCC:  0 out of 60 (0%)
+   Number of DCS:  0 out of 2 (0%)
+   Number of PLLs:  0 out of 4 (0%)
+   Number of DDRDLLs:  0 out of 4 (0%)
+   Number of CLKDIV:  0 out of 4 (0%)
+   Number of ECLKSYNC:  0 out of 10 (0%)
+   Number of ECLKBRIDGECS:  0 out of 2 (0%)
+   Notes:-
+      1. Total number of LUT4s = (Number of logic LUT4s) + 2*(Number of
+     distributed RAMs) + 2*(Number of ripple logic)
+      2. Number of logic LUT4s does not include count of distributed RAM and
+     ripple logic.
+
+        Number Of Mapped DSP Components:
+   --------------------------------
+   MULT18X18D          0
+   MULT9X9D            0
+   ALU54B              0
+   ALU24B              0
+
+   PRADD18A            0
+   PRADD9A             0
+   --------------------------------
+   Number of Used DSP MULT Sites:  0 out of 144 (0 %)
+   Number of Used DSP ALU Sites:  0 out of 72 (0 %)
+   Number of Used DSP PRADD Sites:  0 out of 144 (0 %)
+   Number of clocks:  1
+     Net clk_i_c: 225 loads, 225 rising, 0 falling (Driver: PIO clk_i )
+   Number of Clock Enables:  3
+     Net freq_state_0_sqmuxa: 1 loads, 1 LSLICEs
+     Net debounce_tick: 7 loads, 5 LSLICEs
+     Net nco_enable_tick: 32 loads, 32 LSLICEs
+   Number of local set/reset loads for net rst_i_c merged into GSR:  305
+   Number of LSRs:  0
+   Number of nets driven by tri-state buffers:  0
+   Top 10 highest fanout non-clock nets:
+     Net Gen_NCOs.0.NCO_inst/phase[3]: 103 loads
+     Net Gen_NCOs.0.NCO_inst/phase[4]: 103 loads
+     Net Gen_NCOs.0.NCO_inst/phase[6]: 103 loads
+     Net Gen_NCOs.2.NCO_inst/phase[3]: 103 loads
+     Net Gen_NCOs.2.NCO_inst/phase[4]: 103 loads
+     Net Gen_NCOs.2.NCO_inst/phase[6]: 103 loads
+     Net Gen_NCOs.4.NCO_inst/phase[3]: 103 loads
+     Net Gen_NCOs.4.NCO_inst/phase[4]: 103 loads
+     Net Gen_NCOs.4.NCO_inst/phase[6]: 103 loads
+     Net Gen_NCOs.6.NCO_inst/phase[3]: 103 loads
+
+
+
+
+   Number of warnings:  1
+   Number of errors:    0
+     
+
+
+
+
+<A name="mrp_dwe"></A><B><U><big>Design Errors/Warnings</big></U></B>
+
+WARNING - map: Using local reset signal 'rst_i_c' to infer global GSR net.
+
+
+
+<A name="mrp_ioa"></A><B><U><big>IO (PIO) Attributes</big></U></B>
+
++---------------------+-----------+-----------+------------+
+| IO Name             | Direction | Levelmode | IO         |
+|                     |           |  IO_TYPE  | Register   |
++---------------------+-----------+-----------+------------+
+| led_pwm_o[0]        | OUTPUT    | LVCMOS33  |            |
++---------------------+-----------+-----------+------------+
+| clk_i               | INPUT     | LVCMOS33  |            |
++---------------------+-----------+-----------+------------+
+| led_pwm_o[8]        | OUTPUT    | LVCMOS33  |            |
++---------------------+-----------+-----------+------------+
+| led_pwm_o[7]        | OUTPUT    | LVCMOS33  |            |
++---------------------+-----------+-----------+------------+
+| led_pwm_o[6]        | OUTPUT    | LVCMOS33  |            |
++---------------------+-----------+-----------+------------+
+
+| led_pwm_o[5]        | OUTPUT    | LVCMOS33  |            |
++---------------------+-----------+-----------+------------+
+| led_pwm_o[4]        | OUTPUT    | LVCMOS33  |            |
++---------------------+-----------+-----------+------------+
+| led_pwm_o[3]        | OUTPUT    | LVCMOS33  |            |
++---------------------+-----------+-----------+------------+
+| led_pwm_o[2]        | OUTPUT    | LVCMOS33  |            |
++---------------------+-----------+-----------+------------+
+| led_pwm_o[1]        | OUTPUT    | LVCMOS33  |            |
++---------------------+-----------+-----------+------------+
+| btn_extreme_i       | INPUT     | LVCMOS33  | IN         |
++---------------------+-----------+-----------+------------+
+| btn_freq_i          | INPUT     | LVCMOS33  | IN         |
++---------------------+-----------+-----------+------------+
+| rst_i               | INPUT     | LVCMOS33  |            |
++---------------------+-----------+-----------+------------+
+
+
+
+<A name="mrp_rm"></A><B><U><big>Removed logic</big></U></B>
+
+Block GND undriven or does not drive anything - clipped.
+Block Gen_NCOs.6.NCO_inst/GND undriven or does not drive anything - clipped.
+Block Gen_NCOs.6.NCO_inst/sine_lut_I/GND undriven or does not drive anything -
+     clipped.
+Block Gen_NCOs.6.NCO_inst/sine_lut_I/VCC undriven or does not drive anything -
+     clipped.
+Block Gen_NCOs.8.NCO_inst/GND undriven or does not drive anything - clipped.
+Block Gen_NCOs.0.NCO_inst/GND undriven or does not drive anything - clipped.
+Block Gen_NCOs.0.NCO_inst/sine_lut_I/GND undriven or does not drive anything -
+     clipped.
+Block Gen_NCOs.0.NCO_inst/sine_lut_I/VCC undriven or does not drive anything -
+     clipped.
+Block Gen_NCOs.3.NCO_inst/GND undriven or does not drive anything - clipped.
+Block Gen_NCOs.3.NCO_inst/sine_lut_I/GND undriven or does not drive anything -
+     clipped.
+Block Gen_NCOs.3.NCO_inst/sine_lut_I/VCC undriven or does not drive anything -
+     clipped.
+Block Gen_NCOs.5.NCO_inst/GND undriven or does not drive anything - clipped.
+Block Gen_NCOs.5.NCO_inst/sine_lut_I/GND undriven or does not drive anything -
+     clipped.
+Block Gen_NCOs.5.NCO_inst/sine_lut_I/VCC undriven or does not drive anything -
+     clipped.
+Block Gen_NCOs.4.NCO_inst/GND undriven or does not drive anything - clipped.
+Block Gen_NCOs.4.NCO_inst/sine_lut_I/GND undriven or does not drive anything -
+     clipped.
+Block Gen_NCOs.4.NCO_inst/sine_lut_I/VCC undriven or does not drive anything -
+     clipped.
+Block Gen_NCOs.2.NCO_inst/GND undriven or does not drive anything - clipped.
+Block Gen_NCOs.2.NCO_inst/sine_lut_I/GND undriven or does not drive anything -
+     clipped.
+Block Gen_NCOs.2.NCO_inst/sine_lut_I/VCC undriven or does not drive anything -
+     clipped.
+Block Gen_NCOs.7.NCO_inst/GND undriven or does not drive anything - clipped.
+Block Gen_NCOs.7.NCO_inst/sine_lut_I/GND undriven or does not drive anything -
+     clipped.
+Block Gen_NCOs.7.NCO_inst/sine_lut_I/VCC undriven or does not drive anything -
+
+     clipped.
+Block Gen_NCOs.1.NCO_inst/GND undriven or does not drive anything - clipped.
+Block Gen_NCOs.1.NCO_inst/sine_lut_I/GND undriven or does not drive anything -
+     clipped.
+Block Gen_NCOs.1.NCO_inst/sine_lut_I/VCC undriven or does not drive anything -
+     clipped.
+Signal rst_i_c_i was merged into signal rst_i_c
+Signal VCC undriven or does not drive anything - clipped.
+Signal Gen_NCOs.6.NCO_inst/VCC undriven or does not drive anything - clipped.
+Signal Gen_NCOs.8.NCO_inst/VCC undriven or does not drive anything - clipped.
+Signal Gen_NCOs.8.NCO_inst/sine_lut_I/VCC undriven or does not drive anything -
+     clipped.
+Signal Gen_NCOs.8.NCO_inst/sine_lut_I/GND undriven or does not drive anything -
+     clipped.
+Signal Gen_NCOs.0.NCO_inst/VCC undriven or does not drive anything - clipped.
+Signal Gen_NCOs.3.NCO_inst/VCC undriven or does not drive anything - clipped.
+Signal Gen_NCOs.5.NCO_inst/VCC undriven or does not drive anything - clipped.
+Signal Gen_NCOs.4.NCO_inst/VCC undriven or does not drive anything - clipped.
+Signal Gen_NCOs.2.NCO_inst/VCC undriven or does not drive anything - clipped.
+Signal Gen_NCOs.7.NCO_inst/VCC undriven or does not drive anything - clipped.
+Signal Gen_NCOs.1.NCO_inst/VCC undriven or does not drive anything - clipped.
+Signal Gen_PWMs.0.un2_pwm_out_cry_13_0_S1 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.0.un2_pwm_out_cry_13_0_S0 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.0.un2_pwm_out_cry_11_0_S1 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.0.un2_pwm_out_cry_11_0_S0 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.0.un2_pwm_out_cry_9_0_S1 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.0.un2_pwm_out_cry_9_0_S0 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.0.un2_pwm_out_cry_7_0_S1 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.0.un2_pwm_out_cry_7_0_S0 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.0.un2_pwm_out_cry_5_0_S1 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.0.un2_pwm_out_cry_5_0_S0 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.0.un2_pwm_out_cry_3_0_S1 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.0.un2_pwm_out_cry_3_0_S0 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.0.un2_pwm_out_cry_1_0_S1 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.0.un2_pwm_out_cry_1_0_S0 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.0.un2_pwm_out_cry_0_0_S1 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.0.un2_pwm_out_cry_0_0_S0 undriven or does not drive anything -
+     clipped.
+Signal N_1 undriven or does not drive anything - clipped.
+Signal Gen_PWMs.1.un10_pwm_out_cry_15_0_S0 undriven or does not drive anything -
+     clipped.
+
+Signal Gen_PWMs.1.un10_pwm_out_cry_15_0_COUT undriven or does not drive anything
+     - clipped.
+Signal Gen_PWMs.1.un10_pwm_out_cry_13_0_S1 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.1.un10_pwm_out_cry_13_0_S0 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.1.un10_pwm_out_cry_11_0_S1 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.1.un10_pwm_out_cry_11_0_S0 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.1.un10_pwm_out_cry_9_0_S1 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.1.un10_pwm_out_cry_9_0_S0 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.1.un10_pwm_out_cry_7_0_S1 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.1.un10_pwm_out_cry_7_0_S0 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.1.un10_pwm_out_cry_5_0_S1 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.1.un10_pwm_out_cry_5_0_S0 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.1.un10_pwm_out_cry_3_0_S1 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.1.un10_pwm_out_cry_3_0_S0 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.1.un10_pwm_out_cry_1_0_S1 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.1.un10_pwm_out_cry_1_0_S0 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.1.un10_pwm_out_cry_0_0_S1 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.1.un10_pwm_out_cry_0_0_S0 undriven or does not drive anything -
+     clipped.
+Signal N_2 undriven or does not drive anything - clipped.
+Signal Gen_PWMs.2.un17_pwm_out_cry_15_0_S0 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.2.un17_pwm_out_cry_15_0_COUT undriven or does not drive anything
+     - clipped.
+Signal Gen_PWMs.2.un17_pwm_out_cry_13_0_S1 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.2.un17_pwm_out_cry_13_0_S0 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.2.un17_pwm_out_cry_11_0_S1 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.2.un17_pwm_out_cry_11_0_S0 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.2.un17_pwm_out_cry_9_0_S1 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.2.un17_pwm_out_cry_9_0_S0 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.2.un17_pwm_out_cry_7_0_S1 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.2.un17_pwm_out_cry_7_0_S0 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.2.un17_pwm_out_cry_5_0_S1 undriven or does not drive anything -
+
+     clipped.
+Signal Gen_PWMs.2.un17_pwm_out_cry_5_0_S0 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.2.un17_pwm_out_cry_3_0_S1 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.2.un17_pwm_out_cry_3_0_S0 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.2.un17_pwm_out_cry_1_0_S1 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.2.un17_pwm_out_cry_1_0_S0 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.2.un17_pwm_out_cry_0_0_S1 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.2.un17_pwm_out_cry_0_0_S0 undriven or does not drive anything -
+     clipped.
+Signal N_3 undriven or does not drive anything - clipped.
+Signal Gen_PWMs.3.un24_pwm_out_cry_15_0_S0 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.3.un24_pwm_out_cry_15_0_COUT undriven or does not drive anything
+     - clipped.
+Signal Gen_PWMs.3.un24_pwm_out_cry_13_0_S1 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.3.un24_pwm_out_cry_13_0_S0 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.3.un24_pwm_out_cry_11_0_S1 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.3.un24_pwm_out_cry_11_0_S0 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.3.un24_pwm_out_cry_9_0_S1 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.3.un24_pwm_out_cry_9_0_S0 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.3.un24_pwm_out_cry_7_0_S1 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.3.un24_pwm_out_cry_7_0_S0 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.3.un24_pwm_out_cry_5_0_S1 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.3.un24_pwm_out_cry_5_0_S0 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.3.un24_pwm_out_cry_3_0_S1 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.3.un24_pwm_out_cry_3_0_S0 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.3.un24_pwm_out_cry_1_0_S1 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.3.un24_pwm_out_cry_1_0_S0 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.3.un24_pwm_out_cry_0_0_S1 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.3.un24_pwm_out_cry_0_0_S0 undriven or does not drive anything -
+     clipped.
+Signal N_4 undriven or does not drive anything - clipped.
+Signal Gen_PWMs.4.un31_pwm_out_cry_15_0_S0 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.4.un31_pwm_out_cry_15_0_COUT undriven or does not drive anything
+
+     - clipped.
+Signal Gen_PWMs.4.un31_pwm_out_cry_13_0_S1 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.4.un31_pwm_out_cry_13_0_S0 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.4.un31_pwm_out_cry_11_0_S1 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.4.un31_pwm_out_cry_11_0_S0 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.4.un31_pwm_out_cry_9_0_S1 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.4.un31_pwm_out_cry_9_0_S0 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.4.un31_pwm_out_cry_7_0_S1 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.4.un31_pwm_out_cry_7_0_S0 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.4.un31_pwm_out_cry_5_0_S1 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.4.un31_pwm_out_cry_5_0_S0 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.4.un31_pwm_out_cry_3_0_S1 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.4.un31_pwm_out_cry_3_0_S0 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.4.un31_pwm_out_cry_1_0_S1 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.4.un31_pwm_out_cry_1_0_S0 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.4.un31_pwm_out_cry_0_0_S1 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.4.un31_pwm_out_cry_0_0_S0 undriven or does not drive anything -
+     clipped.
+Signal N_5 undriven or does not drive anything - clipped.
+Signal Gen_PWMs.5.un38_pwm_out_cry_15_0_S0 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.5.un38_pwm_out_cry_15_0_COUT undriven or does not drive anything
+     - clipped.
+Signal Gen_PWMs.5.un38_pwm_out_cry_13_0_S1 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.5.un38_pwm_out_cry_13_0_S0 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.5.un38_pwm_out_cry_11_0_S1 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.5.un38_pwm_out_cry_11_0_S0 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.5.un38_pwm_out_cry_9_0_S1 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.5.un38_pwm_out_cry_9_0_S0 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.5.un38_pwm_out_cry_7_0_S1 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.5.un38_pwm_out_cry_7_0_S0 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.5.un38_pwm_out_cry_5_0_S1 undriven or does not drive anything -
+     clipped.
+
+Signal Gen_PWMs.5.un38_pwm_out_cry_5_0_S0 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.5.un38_pwm_out_cry_3_0_S1 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.5.un38_pwm_out_cry_3_0_S0 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.5.un38_pwm_out_cry_1_0_S1 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.5.un38_pwm_out_cry_1_0_S0 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.5.un38_pwm_out_cry_0_0_S1 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.5.un38_pwm_out_cry_0_0_S0 undriven or does not drive anything -
+     clipped.
+Signal N_6 undriven or does not drive anything - clipped.
+Signal Gen_PWMs.6.un45_pwm_out_cry_15_0_S0 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.6.un45_pwm_out_cry_15_0_COUT undriven or does not drive anything
+     - clipped.
+Signal Gen_PWMs.6.un45_pwm_out_cry_13_0_S1 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.6.un45_pwm_out_cry_13_0_S0 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.6.un45_pwm_out_cry_11_0_S1 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.6.un45_pwm_out_cry_11_0_S0 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.6.un45_pwm_out_cry_9_0_S1 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.6.un45_pwm_out_cry_9_0_S0 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.6.un45_pwm_out_cry_7_0_S1 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.6.un45_pwm_out_cry_7_0_S0 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.6.un45_pwm_out_cry_5_0_S1 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.6.un45_pwm_out_cry_5_0_S0 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.6.un45_pwm_out_cry_3_0_S1 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.6.un45_pwm_out_cry_3_0_S0 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.6.un45_pwm_out_cry_1_0_S1 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.6.un45_pwm_out_cry_1_0_S0 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.6.un45_pwm_out_cry_0_0_S1 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.6.un45_pwm_out_cry_0_0_S0 undriven or does not drive anything -
+     clipped.
+Signal N_7 undriven or does not drive anything - clipped.
+Signal Gen_PWMs.7.un52_pwm_out_cry_15_0_S0 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.7.un52_pwm_out_cry_15_0_COUT undriven or does not drive anything
+     - clipped.
+
+Signal Gen_PWMs.7.un52_pwm_out_cry_13_0_S1 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.7.un52_pwm_out_cry_13_0_S0 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.7.un52_pwm_out_cry_11_0_S1 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.7.un52_pwm_out_cry_11_0_S0 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.7.un52_pwm_out_cry_9_0_S1 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.7.un52_pwm_out_cry_9_0_S0 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.7.un52_pwm_out_cry_7_0_S1 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.7.un52_pwm_out_cry_7_0_S0 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.7.un52_pwm_out_cry_5_0_S1 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.7.un52_pwm_out_cry_5_0_S0 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.7.un52_pwm_out_cry_3_0_S1 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.7.un52_pwm_out_cry_3_0_S0 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.7.un52_pwm_out_cry_1_0_S1 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.7.un52_pwm_out_cry_1_0_S0 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.7.un52_pwm_out_cry_0_0_S1 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.7.un52_pwm_out_cry_0_0_S0 undriven or does not drive anything -
+     clipped.
+Signal N_8 undriven or does not drive anything - clipped.
+Signal Gen_PWMs.8.un59_pwm_out_cry_15_0_S0 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.8.un59_pwm_out_cry_15_0_COUT undriven or does not drive anything
+     - clipped.
+Signal Gen_PWMs.8.un59_pwm_out_cry_13_0_S1 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.8.un59_pwm_out_cry_13_0_S0 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.8.un59_pwm_out_cry_11_0_S1 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.8.un59_pwm_out_cry_11_0_S0 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.8.un59_pwm_out_cry_9_0_S1 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.8.un59_pwm_out_cry_9_0_S0 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.8.un59_pwm_out_cry_7_0_S1 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.8.un59_pwm_out_cry_7_0_S0 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.8.un59_pwm_out_cry_5_0_S1 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.8.un59_pwm_out_cry_5_0_S0 undriven or does not drive anything -
+
+     clipped.
+Signal Gen_PWMs.8.un59_pwm_out_cry_3_0_S1 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.8.un59_pwm_out_cry_3_0_S0 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.8.un59_pwm_out_cry_1_0_S1 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.8.un59_pwm_out_cry_1_0_S0 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.8.un59_pwm_out_cry_0_0_S1 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.8.un59_pwm_out_cry_0_0_S0 undriven or does not drive anything -
+     clipped.
+Signal N_9 undriven or does not drive anything - clipped.
+Signal un5_debounce_cnt_cry_13_0_COUT undriven or does not drive anything -
+     clipped.
+Signal un5_debounce_cnt_cry_0_0_S1 undriven or does not drive anything -
+     clipped.
+Signal un5_debounce_cnt_cry_0_0_S0 undriven or does not drive anything -
+     clipped.
+Signal N_10 undriven or does not drive anything - clipped.
+Signal un3_nco_tick_cnt_s_21_0_S1 undriven or does not drive anything - clipped.
+     
+Signal un3_nco_tick_cnt_s_21_0_COUT undriven or does not drive anything -
+     clipped.
+Signal un3_nco_tick_cnt_cry_0_0_S1 undriven or does not drive anything -
+     clipped.
+Signal un3_nco_tick_cnt_cry_0_0_S0 undriven or does not drive anything -
+     clipped.
+Signal N_11 undriven or does not drive anything - clipped.
+Signal pwm_counter_s_0_S1[15] undriven or does not drive anything - clipped.
+Signal pwm_counter_s_0_COUT[15] undriven or does not drive anything - clipped.
+Signal pwm_counter_cry_0_S0[0] undriven or does not drive anything - clipped.
+Signal N_12 undriven or does not drive anything - clipped.
+Signal Gen_NCOs.6.NCO_inst/un2_phase_acc_cry_5_0_COUT undriven or does not drive
+     anything - clipped.
+Signal Gen_NCOs.6.NCO_inst/un2_phase_acc_cry_0_0_S1 undriven or does not drive
+     anything - clipped.
+Signal Gen_NCOs.6.NCO_inst/un2_phase_acc_cry_0_0_S0 undriven or does not drive
+     anything - clipped.
+Signal Gen_NCOs.6.NCO_inst/N_2 undriven or does not drive anything - clipped.
+Signal Gen_NCOs.6.NCO_inst/sine_0_cry_14_0_COUT_2 undriven or does not drive
+     anything - clipped.
+Signal Gen_NCOs.6.NCO_inst/sine_0_cry_1_0_S1_2 undriven or does not drive
+     anything - clipped.
+Signal Gen_NCOs.6.NCO_inst/sine_0_cry_1_0_S0_2 undriven or does not drive
+     anything - clipped.
+Signal Gen_NCOs.6.NCO_inst/N_3 undriven or does not drive anything - clipped.
+Signal Gen_NCOs.8.NCO_inst/un2_phase_acc_s_7_0_S1 undriven or does not drive
+     anything - clipped.
+Signal Gen_NCOs.8.NCO_inst/un2_phase_acc_s_7_0_COUT undriven or does not drive
+     anything - clipped.
+Signal Gen_NCOs.8.NCO_inst/un2_phase_acc_cry_0_0_S1_0 undriven or does not drive
+     anything - clipped.
+Signal Gen_NCOs.8.NCO_inst/un2_phase_acc_cry_0_0_S0_0 undriven or does not drive
+     anything - clipped.
+
+Signal Gen_NCOs.8.NCO_inst/N_2 undriven or does not drive anything - clipped.
+Signal Gen_NCOs.8.NCO_inst/sine_0_cry_14_0_COUT_1 undriven or does not drive
+     anything - clipped.
+Signal Gen_NCOs.8.NCO_inst/sine_0_cry_1_0_S1_1 undriven or does not drive
+     anything - clipped.
+Signal Gen_NCOs.8.NCO_inst/sine_0_cry_1_0_S0_1 undriven or does not drive
+     anything - clipped.
+Signal Gen_NCOs.8.NCO_inst/N_3 undriven or does not drive anything - clipped.
+Signal Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0_DOB17 undriven or does not
+     drive anything - clipped.
+Signal Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0_DOB16 undriven or does not
+     drive anything - clipped.
+Signal Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0_DOB15 undriven or does not
+     drive anything - clipped.
+Signal Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0_DOB14 undriven or does not
+     drive anything - clipped.
+Signal Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0_DOB13 undriven or does not
+     drive anything - clipped.
+Signal Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0_DOB12 undriven or does not
+     drive anything - clipped.
+Signal Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0_DOB11 undriven or does not
+     drive anything - clipped.
+Signal Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0_DOB10 undriven or does not
+     drive anything - clipped.
+Signal Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0_DOB9 undriven or does not drive
+     anything - clipped.
+Signal Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0_DOB8 undriven or does not drive
+     anything - clipped.
+Signal Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0_DOB7 undriven or does not drive
+     anything - clipped.
+Signal Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0_DOB6 undriven or does not drive
+     anything - clipped.
+Signal Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0_DOB5 undriven or does not drive
+     anything - clipped.
+Signal Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0_DOB4 undriven or does not drive
+     anything - clipped.
+Signal Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0_DOB3 undriven or does not drive
+     anything - clipped.
+Signal Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0_DOB2 undriven or does not drive
+     anything - clipped.
+Signal Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0_DOB1 undriven or does not drive
+     anything - clipped.
+Signal Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0_DOB0 undriven or does not drive
+     anything - clipped.
+Signal Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0_DOA17 undriven or does not
+     drive anything - clipped.
+Signal Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0_DOA16 undriven or does not
+     drive anything - clipped.
+Signal Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0_DOA15 undriven or does not
+     drive anything - clipped.
+Signal Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0_DOA14 undriven or does not
+     drive anything - clipped.
+Signal Gen_NCOs.0.NCO_inst/un2_phase_acc_cry_5_0_COUT_0 undriven or does not
+     drive anything - clipped.
+Signal Gen_NCOs.0.NCO_inst/un2_phase_acc_cry_0_0_S1_1 undriven or does not drive
+     anything - clipped.
+
+Signal Gen_NCOs.0.NCO_inst/un2_phase_acc_cry_0_0_S0_1 undriven or does not drive
+     anything - clipped.
+Signal Gen_NCOs.0.NCO_inst/N_2 undriven or does not drive anything - clipped.
+Signal Gen_NCOs.0.NCO_inst/sine_0_cry_14_0_COUT_0 undriven or does not drive
+     anything - clipped.
+Signal Gen_NCOs.0.NCO_inst/sine_0_cry_1_0_S1_0 undriven or does not drive
+     anything - clipped.
+Signal Gen_NCOs.0.NCO_inst/sine_0_cry_1_0_S0_0 undriven or does not drive
+     anything - clipped.
+Signal Gen_NCOs.0.NCO_inst/N_3 undriven or does not drive anything - clipped.
+Signal Gen_NCOs.3.NCO_inst/sine_0_cry_14_0_COUT undriven or does not drive
+     anything - clipped.
+Signal Gen_NCOs.3.NCO_inst/sine_0_cry_1_0_S1 undriven or does not drive anything
+     - clipped.
+Signal Gen_NCOs.3.NCO_inst/sine_0_cry_1_0_S0 undriven or does not drive anything
+     - clipped.
+Signal Gen_NCOs.3.NCO_inst/N_2 undriven or does not drive anything - clipped.
+Signal Gen_NCOs.5.NCO_inst/sine_0_cry_14_0_COUT_7 undriven or does not drive
+     anything - clipped.
+Signal Gen_NCOs.5.NCO_inst/sine_0_cry_1_0_S1_7 undriven or does not drive
+     anything - clipped.
+Signal Gen_NCOs.5.NCO_inst/sine_0_cry_1_0_S0_7 undriven or does not drive
+     anything - clipped.
+Signal Gen_NCOs.5.NCO_inst/N_2 undriven or does not drive anything - clipped.
+Signal Gen_NCOs.4.NCO_inst/un2_phase_acc_cry_5_0_COUT_1 undriven or does not
+     drive anything - clipped.
+Signal Gen_NCOs.4.NCO_inst/un2_phase_acc_cry_0_0_S1_2 undriven or does not drive
+     anything - clipped.
+Signal Gen_NCOs.4.NCO_inst/un2_phase_acc_cry_0_0_S0_2 undriven or does not drive
+     anything - clipped.
+Signal Gen_NCOs.4.NCO_inst/N_2 undriven or does not drive anything - clipped.
+Signal Gen_NCOs.4.NCO_inst/sine_0_cry_14_0_COUT_6 undriven or does not drive
+     anything - clipped.
+Signal Gen_NCOs.4.NCO_inst/sine_0_cry_1_0_S1_6 undriven or does not drive
+     anything - clipped.
+Signal Gen_NCOs.4.NCO_inst/sine_0_cry_1_0_S0_6 undriven or does not drive
+     anything - clipped.
+Signal Gen_NCOs.4.NCO_inst/N_3 undriven or does not drive anything - clipped.
+Signal Gen_NCOs.2.NCO_inst/un2_phase_acc_cry_5_0_COUT_2 undriven or does not
+     drive anything - clipped.
+Signal Gen_NCOs.2.NCO_inst/un2_phase_acc_cry_0_0_S1_3 undriven or does not drive
+     anything - clipped.
+Signal Gen_NCOs.2.NCO_inst/un2_phase_acc_cry_0_0_S0_3 undriven or does not drive
+     anything - clipped.
+Signal Gen_NCOs.2.NCO_inst/N_2 undriven or does not drive anything - clipped.
+Signal Gen_NCOs.2.NCO_inst/sine_0_cry_14_0_COUT_5 undriven or does not drive
+     anything - clipped.
+Signal Gen_NCOs.2.NCO_inst/sine_0_cry_1_0_S1_5 undriven or does not drive
+     anything - clipped.
+Signal Gen_NCOs.2.NCO_inst/sine_0_cry_1_0_S0_5 undriven or does not drive
+     anything - clipped.
+Signal Gen_NCOs.2.NCO_inst/N_3 undriven or does not drive anything - clipped.
+Signal Gen_NCOs.7.NCO_inst/sine_0_cry_14_0_COUT_4 undriven or does not drive
+     anything - clipped.
+Signal Gen_NCOs.7.NCO_inst/sine_0_cry_1_0_S1_4 undriven or does not drive
+     anything - clipped.
+
+Signal Gen_NCOs.7.NCO_inst/sine_0_cry_1_0_S0_4 undriven or does not drive
+     anything - clipped.
+Signal Gen_NCOs.7.NCO_inst/N_2 undriven or does not drive anything - clipped.
+Signal Gen_NCOs.1.NCO_inst/sine_0_cry_14_0_COUT_3 undriven or does not drive
+     anything - clipped.
+Signal Gen_NCOs.1.NCO_inst/sine_0_cry_1_0_S1_3 undriven or does not drive
+     anything - clipped.
+Signal Gen_NCOs.1.NCO_inst/sine_0_cry_1_0_S0_3 undriven or does not drive
+     anything - clipped.
+Signal Gen_NCOs.1.NCO_inst/N_2 undriven or does not drive anything - clipped.
+Signal Gen_PWMs.0.un2_pwm_out_cry_15_0_S0 undriven or does not drive anything -
+     clipped.
+Signal Gen_PWMs.0.un2_pwm_out_cry_15_0_COUT undriven or does not drive anything
+     - clipped.
+Block rst_i_pad_RNIL77P1 was optimized away.
+Block VCC was optimized away.
+Block Gen_NCOs.6.NCO_inst/VCC was optimized away.
+Block Gen_NCOs.8.NCO_inst/VCC was optimized away.
+Block Gen_NCOs.8.NCO_inst/sine_lut_I/VCC was optimized away.
+Block Gen_NCOs.8.NCO_inst/sine_lut_I/GND was optimized away.
+Block Gen_NCOs.0.NCO_inst/VCC was optimized away.
+Block Gen_NCOs.3.NCO_inst/VCC was optimized away.
+Block Gen_NCOs.5.NCO_inst/VCC was optimized away.
+Block Gen_NCOs.4.NCO_inst/VCC was optimized away.
+Block Gen_NCOs.2.NCO_inst/VCC was optimized away.
+Block Gen_NCOs.7.NCO_inst/VCC was optimized away.
+Block Gen_NCOs.1.NCO_inst/VCC was optimized away.
+
+
+
+<A name="mrp_mem"></A><B><U><big>Memory Usage</big></U></B>
+
+/Gen_NCOs.8.NCO_inst/sine_lut_I:
+    EBRs: 1
+    RAM SLICEs: 0
+    Logic SLICEs: 9
+    PFU Registers: 14
+    -Contains EBR sine_2_0_0:  TYPE= DP16KD,  Width_A= 14,  Depth_A= 256,
+         REGMODE_A= NOREG,  REGMODE_B= NOREG,  RESETMODE= SYNC,  WRITEMODE_A=
+         NORMAL,  WRITEMODE_B= NORMAL,  GSR= DISABLED
+
+     
+
+
+
+<A name="mrp_asic"></A><B><U><big>ASIC Components</big></U></B>
+---------------
+
+Instance Name: Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0
+         Type: DP16KD
+
+
+
+<A name="mrp_gsr"></A><B><U><big>GSR Usage</big></U></B>
+---------
+
+GSR Component:
+   The local reset signal 'rst_i_c' of the design has been inferred as Global
+        Set Reset (GSR). The reset signal used for GSR control is 'rst_i_c'.
+        
+
+
+     GSR Property:
+   The design components with GSR property set to ENABLED will respond to global
+        set reset while the components with GSR property set to DISABLED will
+        not.
+        
+
+
+
+<A name="mrp_runtime"></A><B><U><big>Run Time and Memory Usage</big></U></B>
+-------------------------
+
+   Total CPU Time: 0 secs  
+   Total REAL Time: 2 secs  
+   Peak Memory Usage: 161 MB
+        
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Copyright (c) 1991-1994 by NeoCAD Inc. All rights reserved.
+     Copyright (c) 1995 AT&T Corp.   All rights reserved.
+     Copyright (c) 1995-2001 Lucent Technologies Inc.  All rights reserved.
+     Copyright (c) 2001 Agere Systems   All rights reserved.
+     Copyright (c) 2002-2024 Lattice Semiconductor Corporation,  All rights
+     reserved.
+
+
+
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+</PRE></FONT>
+</BODY>
+</HTML>

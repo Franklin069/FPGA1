@@ -1,0 +1,25 @@
+Resource Usage Report
+Part: lfe5u_45f-6
+
+Register bits: 305 of 43848 (1%)
+PIC Latch:       0
+I/O cells:       13
+
+Details:
+CCU2C:          203
+DP16KD:         1
+FD1P3BX:        13
+FD1P3DX:        50
+FD1S3DX:        240
+GSR:            1
+IB:             4
+IFS1P3BX:       2
+INV:            7
+OB:             9
+ORCALUT4:       130
+PFUMX:          9
+PUR:            1
+ROM128X1A:      56
+ROM64X1A:       28
+VHI:            19
+VLO:            19

@@ -1,0 +1,1614 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<BaliMessageLog>
+    <Task name="Bitgen">
+        <Message>
+            <ID>1009992</ID>
+            <Severity>Info</Severity>
+            <Dynamic> SW_XO3D_SECURITY_ENCRYPTION *NOT* controlled by sa5p00.acd ###</Dynamic>
+        </Message>
+        <Message>
+            <ID>1009992</ID>
+            <Severity>Info</Severity>
+            <Dynamic> SW_XO3D_SECURITY_ENCRYPTION license_securityIP OK</Dynamic>
+        </Message>
+    </Task>
+    <Task name="Map">
+        <Message>
+            <ID>51001030</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>rst_i_c</Dynamic>
+        </Message>
+    </Task>
+    <Task name="Translate">
+        <Message>
+            <ID>1166052</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>logical</Dynamic>
+            <Dynamic>Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0_DOA14</Dynamic>
+            <Navigation>Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0_DOA14</Navigation>
+        </Message>
+        <Message>
+            <ID>1166052</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>logical</Dynamic>
+            <Dynamic>Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0_DOA15</Dynamic>
+            <Navigation>Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0_DOA15</Navigation>
+        </Message>
+        <Message>
+            <ID>1166052</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>logical</Dynamic>
+            <Dynamic>Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0_DOA16</Dynamic>
+            <Navigation>Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0_DOA16</Navigation>
+        </Message>
+        <Message>
+            <ID>1166052</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>logical</Dynamic>
+            <Dynamic>Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0_DOA17</Dynamic>
+            <Navigation>Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0_DOA17</Navigation>
+        </Message>
+        <Message>
+            <ID>1166052</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>logical</Dynamic>
+            <Dynamic>Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0_DOB0</Dynamic>
+            <Navigation>Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0_DOB0</Navigation>
+        </Message>
+        <Message>
+            <ID>1166052</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>logical</Dynamic>
+            <Dynamic>Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0_DOB1</Dynamic>
+            <Navigation>Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0_DOB1</Navigation>
+        </Message>
+        <Message>
+            <ID>1166052</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>logical</Dynamic>
+            <Dynamic>Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0_DOB2</Dynamic>
+            <Navigation>Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0_DOB2</Navigation>
+        </Message>
+        <Message>
+            <ID>1166052</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>logical</Dynamic>
+            <Dynamic>Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0_DOB3</Dynamic>
+            <Navigation>Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0_DOB3</Navigation>
+        </Message>
+        <Message>
+            <ID>1166052</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>logical</Dynamic>
+            <Dynamic>Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0_DOB4</Dynamic>
+            <Navigation>Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0_DOB4</Navigation>
+        </Message>
+        <Message>
+            <ID>1166052</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>logical</Dynamic>
+            <Dynamic>Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0_DOB5</Dynamic>
+            <Navigation>Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0_DOB5</Navigation>
+        </Message>
+        <Message>
+            <ID>1166052</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>logical</Dynamic>
+            <Dynamic>Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0_DOB6</Dynamic>
+            <Navigation>Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0_DOB6</Navigation>
+        </Message>
+        <Message>
+            <ID>1166052</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>logical</Dynamic>
+            <Dynamic>Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0_DOB7</Dynamic>
+            <Navigation>Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0_DOB7</Navigation>
+        </Message>
+        <Message>
+            <ID>1166052</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>logical</Dynamic>
+            <Dynamic>Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0_DOB8</Dynamic>
+            <Navigation>Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0_DOB8</Navigation>
+        </Message>
+        <Message>
+            <ID>1166052</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>logical</Dynamic>
+            <Dynamic>Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0_DOB9</Dynamic>
+            <Navigation>Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0_DOB9</Navigation>
+        </Message>
+        <Message>
+            <ID>1166052</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>logical</Dynamic>
+            <Dynamic>Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0_DOB10</Dynamic>
+            <Navigation>Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0_DOB10</Navigation>
+        </Message>
+        <Message>
+            <ID>1166052</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>logical</Dynamic>
+            <Dynamic>Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0_DOB11</Dynamic>
+            <Navigation>Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0_DOB11</Navigation>
+        </Message>
+        <Message>
+            <ID>1166052</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>logical</Dynamic>
+            <Dynamic>Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0_DOB12</Dynamic>
+            <Navigation>Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0_DOB12</Navigation>
+        </Message>
+        <Message>
+            <ID>1166052</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>logical</Dynamic>
+            <Dynamic>Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0_DOB13</Dynamic>
+            <Navigation>Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0_DOB13</Navigation>
+        </Message>
+        <Message>
+            <ID>1166052</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>logical</Dynamic>
+            <Dynamic>Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0_DOB14</Dynamic>
+            <Navigation>Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0_DOB14</Navigation>
+        </Message>
+        <Message>
+            <ID>1166052</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>logical</Dynamic>
+            <Dynamic>Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0_DOB15</Dynamic>
+            <Navigation>Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0_DOB15</Navigation>
+        </Message>
+        <Message>
+            <ID>1166052</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>logical</Dynamic>
+            <Dynamic>Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0_DOB16</Dynamic>
+            <Navigation>Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0_DOB16</Navigation>
+        </Message>
+        <Message>
+            <ID>1166052</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>logical</Dynamic>
+            <Dynamic>Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0_DOB17</Dynamic>
+            <Navigation>Gen_NCOs.8.NCO_inst/sine_lut_I/sine_2_0_0_DOB17</Navigation>
+        </Message>
+        <Message>
+            <ID>1163101</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>22</Dynamic>
+        </Message>
+    </Task>
+    <Task name="Synplify_Synthesis">
+        <Message>
+            <ID>2011000</ID>
+            <Severity>Info</Severity>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>CL169 :&quot;C:\Users\Admin\Documents\NCO-v3\src\pwm_nco.vhd&quot;:145:8:145:9|Pruning unused register btn_freq_pulse_3. Make sure that there are no unused intermediate registers.</Dynamic>
+            <Navigation>CL169</Navigation>
+            <Navigation>C:\Users\Admin\Documents\NCO-v3\src\pwm_nco.vhd</Navigation>
+            <Navigation>145</Navigation>
+            <Navigation>8</Navigation>
+            <Navigation>145</Navigation>
+            <Navigation>9</Navigation>
+            <Navigation>Pruning unused register btn_freq_pulse_3. Make sure that there are no unused intermediate registers.</Navigation>
+        </Message>
+        <Message>
+            <ID>2019993</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>FX474 |User-specified initial value defined for some sequential elements which can prevent optimum synthesis results from being achieved.</Dynamic>
+            <Navigation>FX474</Navigation>
+            <Navigation>User-specified initial value defined for some sequential elements which can prevent optimum synthesis results from being achieved. </Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>MT529 :&quot;c:\users\admin\documents\nco-v3\src\sine_lut.vhd&quot;:28:8:28:9|Found inferred clock pwm_nco_demo|clk_i which controls 336 sequential elements including Gen_NCOs\.6\.NCO_inst.sine_lut_I.sine[13:0]. This clock has no specified timing constraint which may prevent conversion of gated or generated clocks and may adversely impact design performance.</Dynamic>
+            <Navigation>MT529</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\sine_lut.vhd</Navigation>
+            <Navigation>28</Navigation>
+            <Navigation>8</Navigation>
+            <Navigation>28</Navigation>
+            <Navigation>9</Navigation>
+            <Navigation>Found inferred clock pwm_nco_demo|clk_i which controls 336 sequential elements including Gen_NCOs\.6\.NCO_inst.sine_lut_I.sine[13:0]. This clock has no specified timing constraint which may prevent conversion of gated or generated clocks and may adversely impact design performance. </Navigation>
+        </Message>
+        <Message>
+            <ID>2019993</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>FX474 |User-specified initial value defined for some sequential elements which can prevent optimum synthesis results from being achieved.</Dynamic>
+            <Navigation>FX474</Navigation>
+            <Navigation>User-specified initial value defined for some sequential elements which can prevent optimum synthesis results from being achieved. </Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>BN161 :&quot;c:\users\admin\documents\nco-v3\src\pwm_nco.vhd&quot;:5:7:5:18|Net N_23 has multiple drivers .</Dynamic>
+            <Navigation>BN161</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\pwm_nco.vhd</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>7</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>18</Navigation>
+            <Navigation>Net N_23 has multiple drivers .</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>BN161 :&quot;c:\users\admin\documents\nco-v3\src\pwm_nco.vhd&quot;:5:7:5:18|Net Gen_PWMs\.0\.un2_pwm_out_0 has multiple drivers .</Dynamic>
+            <Navigation>BN161</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\pwm_nco.vhd</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>7</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>18</Navigation>
+            <Navigation>Net Gen_PWMs\.0\.un2_pwm_out_0 has multiple drivers .</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>BN161 :&quot;c:\users\admin\documents\nco-v3\src\pwm_nco.vhd&quot;:5:7:5:18|Net Gen_PWMs\.0\.un2_pwm_out_1 has multiple drivers .</Dynamic>
+            <Navigation>BN161</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\pwm_nco.vhd</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>7</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>18</Navigation>
+            <Navigation>Net Gen_PWMs\.0\.un2_pwm_out_1 has multiple drivers .</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>BN161 :&quot;c:\users\admin\documents\nco-v3\src\pwm_nco.vhd&quot;:5:7:5:18|Net Gen_PWMs\.0\.un2_pwm_out_2 has multiple drivers .</Dynamic>
+            <Navigation>BN161</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\pwm_nco.vhd</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>7</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>18</Navigation>
+            <Navigation>Net Gen_PWMs\.0\.un2_pwm_out_2 has multiple drivers .</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>BN161 :&quot;c:\users\admin\documents\nco-v3\src\pwm_nco.vhd&quot;:5:7:5:18|Net Gen_PWMs\.0\.un2_pwm_out_3 has multiple drivers .</Dynamic>
+            <Navigation>BN161</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\pwm_nco.vhd</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>7</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>18</Navigation>
+            <Navigation>Net Gen_PWMs\.0\.un2_pwm_out_3 has multiple drivers .</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>BN161 :&quot;c:\users\admin\documents\nco-v3\src\pwm_nco.vhd&quot;:5:7:5:18|Net Gen_PWMs\.0\.un2_pwm_out_4 has multiple drivers .</Dynamic>
+            <Navigation>BN161</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\pwm_nco.vhd</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>7</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>18</Navigation>
+            <Navigation>Net Gen_PWMs\.0\.un2_pwm_out_4 has multiple drivers .</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>BN161 :&quot;c:\users\admin\documents\nco-v3\src\pwm_nco.vhd&quot;:5:7:5:18|Net Gen_PWMs\.0\.un2_pwm_out_5 has multiple drivers .</Dynamic>
+            <Navigation>BN161</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\pwm_nco.vhd</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>7</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>18</Navigation>
+            <Navigation>Net Gen_PWMs\.0\.un2_pwm_out_5 has multiple drivers .</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>BN161 :&quot;c:\users\admin\documents\nco-v3\src\pwm_nco.vhd&quot;:5:7:5:18|Net Gen_PWMs\.0\.un2_pwm_out_6 has multiple drivers .</Dynamic>
+            <Navigation>BN161</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\pwm_nco.vhd</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>7</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>18</Navigation>
+            <Navigation>Net Gen_PWMs\.0\.un2_pwm_out_6 has multiple drivers .</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>BN161 :&quot;c:\users\admin\documents\nco-v3\src\pwm_nco.vhd&quot;:5:7:5:18|Net Gen_PWMs\.0\.un2_pwm_out_7 has multiple drivers .</Dynamic>
+            <Navigation>BN161</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\pwm_nco.vhd</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>7</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>18</Navigation>
+            <Navigation>Net Gen_PWMs\.0\.un2_pwm_out_7 has multiple drivers .</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>BN161 :&quot;c:\users\admin\documents\nco-v3\src\pwm_nco.vhd&quot;:5:7:5:18|Net Gen_PWMs\.0\.un2_pwm_out_8 has multiple drivers .</Dynamic>
+            <Navigation>BN161</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\pwm_nco.vhd</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>7</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>18</Navigation>
+            <Navigation>Net Gen_PWMs\.0\.un2_pwm_out_8 has multiple drivers .</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>BN161 :&quot;c:\users\admin\documents\nco-v3\src\pwm_nco.vhd&quot;:5:7:5:18|Net Gen_PWMs\.0\.un2_pwm_out_9 has multiple drivers .</Dynamic>
+            <Navigation>BN161</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\pwm_nco.vhd</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>7</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>18</Navigation>
+            <Navigation>Net Gen_PWMs\.0\.un2_pwm_out_9 has multiple drivers .</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>BN161 :&quot;c:\users\admin\documents\nco-v3\src\pwm_nco.vhd&quot;:5:7:5:18|Net Gen_PWMs\.0\.un2_pwm_out_10 has multiple drivers .</Dynamic>
+            <Navigation>BN161</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\pwm_nco.vhd</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>7</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>18</Navigation>
+            <Navigation>Net Gen_PWMs\.0\.un2_pwm_out_10 has multiple drivers .</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>BN161 :&quot;c:\users\admin\documents\nco-v3\src\pwm_nco.vhd&quot;:5:7:5:18|Net Gen_PWMs\.0\.un2_pwm_out_11 has multiple drivers .</Dynamic>
+            <Navigation>BN161</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\pwm_nco.vhd</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>7</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>18</Navigation>
+            <Navigation>Net Gen_PWMs\.0\.un2_pwm_out_11 has multiple drivers .</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>BN161 :&quot;c:\users\admin\documents\nco-v3\src\pwm_nco.vhd&quot;:5:7:5:18|Net Gen_PWMs\.0\.un2_pwm_out_12 has multiple drivers .</Dynamic>
+            <Navigation>BN161</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\pwm_nco.vhd</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>7</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>18</Navigation>
+            <Navigation>Net Gen_PWMs\.0\.un2_pwm_out_12 has multiple drivers .</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>BN161 :&quot;c:\users\admin\documents\nco-v3\src\pwm_nco.vhd&quot;:5:7:5:18|Net Gen_PWMs\.0\.un2_pwm_out_13 has multiple drivers .</Dynamic>
+            <Navigation>BN161</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\pwm_nco.vhd</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>7</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>18</Navigation>
+            <Navigation>Net Gen_PWMs\.0\.un2_pwm_out_13 has multiple drivers .</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>BN161 :&quot;c:\users\admin\documents\nco-v3\src\pwm_nco.vhd&quot;:5:7:5:18|Net Gen_PWMs\.0\.un2_pwm_out_14 has multiple drivers .</Dynamic>
+            <Navigation>BN161</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\pwm_nco.vhd</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>7</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>18</Navigation>
+            <Navigation>Net Gen_PWMs\.0\.un2_pwm_out_14 has multiple drivers .</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>BN161 :&quot;c:\users\admin\documents\nco-v3\src\pwm_nco.vhd&quot;:5:7:5:18|Net Gen_PWMs\.0\.un2_pwm_out_15 has multiple drivers .</Dynamic>
+            <Navigation>BN161</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\pwm_nco.vhd</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>7</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>18</Navigation>
+            <Navigation>Net Gen_PWMs\.0\.un2_pwm_out_15 has multiple drivers .</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>BN161 :&quot;c:\users\admin\documents\nco-v3\src\pwm_nco.vhd&quot;:5:7:5:18|Net Gen_PWMs\.1\.un10_pwm_out_0 has multiple drivers .</Dynamic>
+            <Navigation>BN161</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\pwm_nco.vhd</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>7</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>18</Navigation>
+            <Navigation>Net Gen_PWMs\.1\.un10_pwm_out_0 has multiple drivers .</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>BN161 :&quot;c:\users\admin\documents\nco-v3\src\pwm_nco.vhd&quot;:5:7:5:18|Net Gen_PWMs\.1\.un10_pwm_out_1 has multiple drivers .</Dynamic>
+            <Navigation>BN161</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\pwm_nco.vhd</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>7</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>18</Navigation>
+            <Navigation>Net Gen_PWMs\.1\.un10_pwm_out_1 has multiple drivers .</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>BN161 :&quot;c:\users\admin\documents\nco-v3\src\pwm_nco.vhd&quot;:5:7:5:18|Net Gen_PWMs\.1\.un10_pwm_out_2 has multiple drivers .</Dynamic>
+            <Navigation>BN161</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\pwm_nco.vhd</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>7</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>18</Navigation>
+            <Navigation>Net Gen_PWMs\.1\.un10_pwm_out_2 has multiple drivers .</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>BN161 :&quot;c:\users\admin\documents\nco-v3\src\pwm_nco.vhd&quot;:5:7:5:18|Net Gen_PWMs\.1\.un10_pwm_out_3 has multiple drivers .</Dynamic>
+            <Navigation>BN161</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\pwm_nco.vhd</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>7</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>18</Navigation>
+            <Navigation>Net Gen_PWMs\.1\.un10_pwm_out_3 has multiple drivers .</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>BN161 :&quot;c:\users\admin\documents\nco-v3\src\pwm_nco.vhd&quot;:5:7:5:18|Net Gen_PWMs\.1\.un10_pwm_out_4 has multiple drivers .</Dynamic>
+            <Navigation>BN161</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\pwm_nco.vhd</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>7</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>18</Navigation>
+            <Navigation>Net Gen_PWMs\.1\.un10_pwm_out_4 has multiple drivers .</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>BN161 :&quot;c:\users\admin\documents\nco-v3\src\pwm_nco.vhd&quot;:5:7:5:18|Net Gen_PWMs\.1\.un10_pwm_out_5 has multiple drivers .</Dynamic>
+            <Navigation>BN161</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\pwm_nco.vhd</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>7</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>18</Navigation>
+            <Navigation>Net Gen_PWMs\.1\.un10_pwm_out_5 has multiple drivers .</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>BN161 :&quot;c:\users\admin\documents\nco-v3\src\pwm_nco.vhd&quot;:5:7:5:18|Net Gen_PWMs\.1\.un10_pwm_out_6 has multiple drivers .</Dynamic>
+            <Navigation>BN161</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\pwm_nco.vhd</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>7</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>18</Navigation>
+            <Navigation>Net Gen_PWMs\.1\.un10_pwm_out_6 has multiple drivers .</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>BN161 :&quot;c:\users\admin\documents\nco-v3\src\pwm_nco.vhd&quot;:5:7:5:18|Net Gen_PWMs\.1\.un10_pwm_out_7 has multiple drivers .</Dynamic>
+            <Navigation>BN161</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\pwm_nco.vhd</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>7</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>18</Navigation>
+            <Navigation>Net Gen_PWMs\.1\.un10_pwm_out_7 has multiple drivers .</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>BN161 :&quot;c:\users\admin\documents\nco-v3\src\pwm_nco.vhd&quot;:5:7:5:18|Net Gen_PWMs\.1\.un10_pwm_out_8 has multiple drivers .</Dynamic>
+            <Navigation>BN161</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\pwm_nco.vhd</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>7</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>18</Navigation>
+            <Navigation>Net Gen_PWMs\.1\.un10_pwm_out_8 has multiple drivers .</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>BN161 :&quot;c:\users\admin\documents\nco-v3\src\pwm_nco.vhd&quot;:5:7:5:18|Net Gen_PWMs\.1\.un10_pwm_out_9 has multiple drivers .</Dynamic>
+            <Navigation>BN161</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\pwm_nco.vhd</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>7</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>18</Navigation>
+            <Navigation>Net Gen_PWMs\.1\.un10_pwm_out_9 has multiple drivers .</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>BN161 :&quot;c:\users\admin\documents\nco-v3\src\pwm_nco.vhd&quot;:5:7:5:18|Net Gen_PWMs\.1\.un10_pwm_out_10 has multiple drivers .</Dynamic>
+            <Navigation>BN161</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\pwm_nco.vhd</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>7</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>18</Navigation>
+            <Navigation>Net Gen_PWMs\.1\.un10_pwm_out_10 has multiple drivers .</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>BN161 :&quot;c:\users\admin\documents\nco-v3\src\pwm_nco.vhd&quot;:5:7:5:18|Net Gen_PWMs\.1\.un10_pwm_out_11 has multiple drivers .</Dynamic>
+            <Navigation>BN161</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\pwm_nco.vhd</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>7</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>18</Navigation>
+            <Navigation>Net Gen_PWMs\.1\.un10_pwm_out_11 has multiple drivers .</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>BN161 :&quot;c:\users\admin\documents\nco-v3\src\pwm_nco.vhd&quot;:5:7:5:18|Net Gen_PWMs\.1\.un10_pwm_out_12 has multiple drivers .</Dynamic>
+            <Navigation>BN161</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\pwm_nco.vhd</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>7</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>18</Navigation>
+            <Navigation>Net Gen_PWMs\.1\.un10_pwm_out_12 has multiple drivers .</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>BN161 :&quot;c:\users\admin\documents\nco-v3\src\pwm_nco.vhd&quot;:5:7:5:18|Net Gen_PWMs\.1\.un10_pwm_out_13 has multiple drivers .</Dynamic>
+            <Navigation>BN161</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\pwm_nco.vhd</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>7</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>18</Navigation>
+            <Navigation>Net Gen_PWMs\.1\.un10_pwm_out_13 has multiple drivers .</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>BN161 :&quot;c:\users\admin\documents\nco-v3\src\pwm_nco.vhd&quot;:5:7:5:18|Net Gen_PWMs\.1\.un10_pwm_out_14 has multiple drivers .</Dynamic>
+            <Navigation>BN161</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\pwm_nco.vhd</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>7</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>18</Navigation>
+            <Navigation>Net Gen_PWMs\.1\.un10_pwm_out_14 has multiple drivers .</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>BN161 :&quot;c:\users\admin\documents\nco-v3\src\pwm_nco.vhd&quot;:5:7:5:18|Net Gen_PWMs\.1\.un10_pwm_out_15 has multiple drivers .</Dynamic>
+            <Navigation>BN161</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\pwm_nco.vhd</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>7</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>18</Navigation>
+            <Navigation>Net Gen_PWMs\.1\.un10_pwm_out_15 has multiple drivers .</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>BN161 :&quot;c:\users\admin\documents\nco-v3\src\pwm_nco.vhd&quot;:5:7:5:18|Net Gen_PWMs\.2\.un17_pwm_out_0 has multiple drivers .</Dynamic>
+            <Navigation>BN161</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\pwm_nco.vhd</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>7</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>18</Navigation>
+            <Navigation>Net Gen_PWMs\.2\.un17_pwm_out_0 has multiple drivers .</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>BN161 :&quot;c:\users\admin\documents\nco-v3\src\pwm_nco.vhd&quot;:5:7:5:18|Net Gen_PWMs\.2\.un17_pwm_out_1 has multiple drivers .</Dynamic>
+            <Navigation>BN161</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\pwm_nco.vhd</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>7</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>18</Navigation>
+            <Navigation>Net Gen_PWMs\.2\.un17_pwm_out_1 has multiple drivers .</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>BN161 :&quot;c:\users\admin\documents\nco-v3\src\pwm_nco.vhd&quot;:5:7:5:18|Net Gen_PWMs\.2\.un17_pwm_out_2 has multiple drivers .</Dynamic>
+            <Navigation>BN161</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\pwm_nco.vhd</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>7</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>18</Navigation>
+            <Navigation>Net Gen_PWMs\.2\.un17_pwm_out_2 has multiple drivers .</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>BN161 :&quot;c:\users\admin\documents\nco-v3\src\pwm_nco.vhd&quot;:5:7:5:18|Net Gen_PWMs\.2\.un17_pwm_out_3 has multiple drivers .</Dynamic>
+            <Navigation>BN161</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\pwm_nco.vhd</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>7</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>18</Navigation>
+            <Navigation>Net Gen_PWMs\.2\.un17_pwm_out_3 has multiple drivers .</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>BN161 :&quot;c:\users\admin\documents\nco-v3\src\pwm_nco.vhd&quot;:5:7:5:18|Net Gen_PWMs\.2\.un17_pwm_out_4 has multiple drivers .</Dynamic>
+            <Navigation>BN161</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\pwm_nco.vhd</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>7</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>18</Navigation>
+            <Navigation>Net Gen_PWMs\.2\.un17_pwm_out_4 has multiple drivers .</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>BN161 :&quot;c:\users\admin\documents\nco-v3\src\pwm_nco.vhd&quot;:5:7:5:18|Net Gen_PWMs\.2\.un17_pwm_out_5 has multiple drivers .</Dynamic>
+            <Navigation>BN161</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\pwm_nco.vhd</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>7</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>18</Navigation>
+            <Navigation>Net Gen_PWMs\.2\.un17_pwm_out_5 has multiple drivers .</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>BN161 :&quot;c:\users\admin\documents\nco-v3\src\pwm_nco.vhd&quot;:5:7:5:18|Net Gen_PWMs\.2\.un17_pwm_out_6 has multiple drivers .</Dynamic>
+            <Navigation>BN161</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\pwm_nco.vhd</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>7</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>18</Navigation>
+            <Navigation>Net Gen_PWMs\.2\.un17_pwm_out_6 has multiple drivers .</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>BN161 :&quot;c:\users\admin\documents\nco-v3\src\pwm_nco.vhd&quot;:5:7:5:18|Net Gen_PWMs\.2\.un17_pwm_out_7 has multiple drivers .</Dynamic>
+            <Navigation>BN161</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\pwm_nco.vhd</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>7</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>18</Navigation>
+            <Navigation>Net Gen_PWMs\.2\.un17_pwm_out_7 has multiple drivers .</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>BN161 :&quot;c:\users\admin\documents\nco-v3\src\pwm_nco.vhd&quot;:5:7:5:18|Net Gen_PWMs\.2\.un17_pwm_out_8 has multiple drivers .</Dynamic>
+            <Navigation>BN161</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\pwm_nco.vhd</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>7</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>18</Navigation>
+            <Navigation>Net Gen_PWMs\.2\.un17_pwm_out_8 has multiple drivers .</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>BN161 :&quot;c:\users\admin\documents\nco-v3\src\pwm_nco.vhd&quot;:5:7:5:18|Net Gen_PWMs\.2\.un17_pwm_out_9 has multiple drivers .</Dynamic>
+            <Navigation>BN161</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\pwm_nco.vhd</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>7</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>18</Navigation>
+            <Navigation>Net Gen_PWMs\.2\.un17_pwm_out_9 has multiple drivers .</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>BN161 :&quot;c:\users\admin\documents\nco-v3\src\pwm_nco.vhd&quot;:5:7:5:18|Net Gen_PWMs\.2\.un17_pwm_out_10 has multiple drivers .</Dynamic>
+            <Navigation>BN161</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\pwm_nco.vhd</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>7</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>18</Navigation>
+            <Navigation>Net Gen_PWMs\.2\.un17_pwm_out_10 has multiple drivers .</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>BN161 :&quot;c:\users\admin\documents\nco-v3\src\pwm_nco.vhd&quot;:5:7:5:18|Net Gen_PWMs\.2\.un17_pwm_out_11 has multiple drivers .</Dynamic>
+            <Navigation>BN161</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\pwm_nco.vhd</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>7</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>18</Navigation>
+            <Navigation>Net Gen_PWMs\.2\.un17_pwm_out_11 has multiple drivers .</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>BN161 :&quot;c:\users\admin\documents\nco-v3\src\pwm_nco.vhd&quot;:5:7:5:18|Net Gen_PWMs\.2\.un17_pwm_out_12 has multiple drivers .</Dynamic>
+            <Navigation>BN161</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\pwm_nco.vhd</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>7</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>18</Navigation>
+            <Navigation>Net Gen_PWMs\.2\.un17_pwm_out_12 has multiple drivers .</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>BN161 :&quot;c:\users\admin\documents\nco-v3\src\pwm_nco.vhd&quot;:5:7:5:18|Net Gen_PWMs\.2\.un17_pwm_out_13 has multiple drivers .</Dynamic>
+            <Navigation>BN161</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\pwm_nco.vhd</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>7</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>18</Navigation>
+            <Navigation>Net Gen_PWMs\.2\.un17_pwm_out_13 has multiple drivers .</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>BN161 :&quot;c:\users\admin\documents\nco-v3\src\pwm_nco.vhd&quot;:5:7:5:18|Net Gen_PWMs\.2\.un17_pwm_out_14 has multiple drivers .</Dynamic>
+            <Navigation>BN161</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\pwm_nco.vhd</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>7</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>18</Navigation>
+            <Navigation>Net Gen_PWMs\.2\.un17_pwm_out_14 has multiple drivers .</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>BN161 :&quot;c:\users\admin\documents\nco-v3\src\pwm_nco.vhd&quot;:5:7:5:18|Net Gen_PWMs\.2\.un17_pwm_out_15 has multiple drivers .</Dynamic>
+            <Navigation>BN161</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\pwm_nco.vhd</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>7</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>18</Navigation>
+            <Navigation>Net Gen_PWMs\.2\.un17_pwm_out_15 has multiple drivers .</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>BN161 :&quot;c:\users\admin\documents\nco-v3\src\pwm_nco.vhd&quot;:5:7:5:18|Net Gen_PWMs\.3\.un24_pwm_out_0 has multiple drivers .</Dynamic>
+            <Navigation>BN161</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\pwm_nco.vhd</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>7</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>18</Navigation>
+            <Navigation>Net Gen_PWMs\.3\.un24_pwm_out_0 has multiple drivers .</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>BN161 :&quot;c:\users\admin\documents\nco-v3\src\pwm_nco.vhd&quot;:5:7:5:18|Net Gen_PWMs\.3\.un24_pwm_out_1 has multiple drivers .</Dynamic>
+            <Navigation>BN161</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\pwm_nco.vhd</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>7</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>18</Navigation>
+            <Navigation>Net Gen_PWMs\.3\.un24_pwm_out_1 has multiple drivers .</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>BN161 :&quot;c:\users\admin\documents\nco-v3\src\pwm_nco.vhd&quot;:5:7:5:18|Net Gen_PWMs\.3\.un24_pwm_out_2 has multiple drivers .</Dynamic>
+            <Navigation>BN161</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\pwm_nco.vhd</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>7</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>18</Navigation>
+            <Navigation>Net Gen_PWMs\.3\.un24_pwm_out_2 has multiple drivers .</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>BN161 :&quot;c:\users\admin\documents\nco-v3\src\pwm_nco.vhd&quot;:5:7:5:18|Net Gen_PWMs\.3\.un24_pwm_out_3 has multiple drivers .</Dynamic>
+            <Navigation>BN161</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\pwm_nco.vhd</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>7</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>18</Navigation>
+            <Navigation>Net Gen_PWMs\.3\.un24_pwm_out_3 has multiple drivers .</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>BN161 :&quot;c:\users\admin\documents\nco-v3\src\pwm_nco.vhd&quot;:5:7:5:18|Net Gen_PWMs\.3\.un24_pwm_out_4 has multiple drivers .</Dynamic>
+            <Navigation>BN161</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\pwm_nco.vhd</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>7</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>18</Navigation>
+            <Navigation>Net Gen_PWMs\.3\.un24_pwm_out_4 has multiple drivers .</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>BN161 :&quot;c:\users\admin\documents\nco-v3\src\pwm_nco.vhd&quot;:5:7:5:18|Net Gen_PWMs\.3\.un24_pwm_out_5 has multiple drivers .</Dynamic>
+            <Navigation>BN161</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\pwm_nco.vhd</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>7</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>18</Navigation>
+            <Navigation>Net Gen_PWMs\.3\.un24_pwm_out_5 has multiple drivers .</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>BN161 :&quot;c:\users\admin\documents\nco-v3\src\pwm_nco.vhd&quot;:5:7:5:18|Net Gen_PWMs\.3\.un24_pwm_out_6 has multiple drivers .</Dynamic>
+            <Navigation>BN161</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\pwm_nco.vhd</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>7</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>18</Navigation>
+            <Navigation>Net Gen_PWMs\.3\.un24_pwm_out_6 has multiple drivers .</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>BN161 :&quot;c:\users\admin\documents\nco-v3\src\pwm_nco.vhd&quot;:5:7:5:18|Net Gen_PWMs\.3\.un24_pwm_out_7 has multiple drivers .</Dynamic>
+            <Navigation>BN161</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\pwm_nco.vhd</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>7</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>18</Navigation>
+            <Navigation>Net Gen_PWMs\.3\.un24_pwm_out_7 has multiple drivers .</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>BN161 :&quot;c:\users\admin\documents\nco-v3\src\pwm_nco.vhd&quot;:5:7:5:18|Net Gen_PWMs\.3\.un24_pwm_out_8 has multiple drivers .</Dynamic>
+            <Navigation>BN161</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\pwm_nco.vhd</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>7</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>18</Navigation>
+            <Navigation>Net Gen_PWMs\.3\.un24_pwm_out_8 has multiple drivers .</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>BN161 :&quot;c:\users\admin\documents\nco-v3\src\pwm_nco.vhd&quot;:5:7:5:18|Net Gen_PWMs\.3\.un24_pwm_out_9 has multiple drivers .</Dynamic>
+            <Navigation>BN161</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\pwm_nco.vhd</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>7</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>18</Navigation>
+            <Navigation>Net Gen_PWMs\.3\.un24_pwm_out_9 has multiple drivers .</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>BN161 :&quot;c:\users\admin\documents\nco-v3\src\pwm_nco.vhd&quot;:5:7:5:18|Net Gen_PWMs\.3\.un24_pwm_out_10 has multiple drivers .</Dynamic>
+            <Navigation>BN161</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\pwm_nco.vhd</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>7</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>18</Navigation>
+            <Navigation>Net Gen_PWMs\.3\.un24_pwm_out_10 has multiple drivers .</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>BN161 :&quot;c:\users\admin\documents\nco-v3\src\pwm_nco.vhd&quot;:5:7:5:18|Net Gen_PWMs\.3\.un24_pwm_out_11 has multiple drivers .</Dynamic>
+            <Navigation>BN161</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\pwm_nco.vhd</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>7</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>18</Navigation>
+            <Navigation>Net Gen_PWMs\.3\.un24_pwm_out_11 has multiple drivers .</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>BN161 :&quot;c:\users\admin\documents\nco-v3\src\pwm_nco.vhd&quot;:5:7:5:18|Net Gen_PWMs\.3\.un24_pwm_out_12 has multiple drivers .</Dynamic>
+            <Navigation>BN161</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\pwm_nco.vhd</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>7</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>18</Navigation>
+            <Navigation>Net Gen_PWMs\.3\.un24_pwm_out_12 has multiple drivers .</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>BN161 :&quot;c:\users\admin\documents\nco-v3\src\pwm_nco.vhd&quot;:5:7:5:18|Net Gen_PWMs\.3\.un24_pwm_out_13 has multiple drivers .</Dynamic>
+            <Navigation>BN161</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\pwm_nco.vhd</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>7</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>18</Navigation>
+            <Navigation>Net Gen_PWMs\.3\.un24_pwm_out_13 has multiple drivers .</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>BN161 :&quot;c:\users\admin\documents\nco-v3\src\pwm_nco.vhd&quot;:5:7:5:18|Net Gen_PWMs\.3\.un24_pwm_out_14 has multiple drivers .</Dynamic>
+            <Navigation>BN161</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\pwm_nco.vhd</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>7</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>18</Navigation>
+            <Navigation>Net Gen_PWMs\.3\.un24_pwm_out_14 has multiple drivers .</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>BN161 :&quot;c:\users\admin\documents\nco-v3\src\pwm_nco.vhd&quot;:5:7:5:18|Net Gen_PWMs\.3\.un24_pwm_out_15 has multiple drivers .</Dynamic>
+            <Navigation>BN161</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\pwm_nco.vhd</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>7</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>18</Navigation>
+            <Navigation>Net Gen_PWMs\.3\.un24_pwm_out_15 has multiple drivers .</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>BN161 :&quot;c:\users\admin\documents\nco-v3\src\pwm_nco.vhd&quot;:5:7:5:18|Net Gen_PWMs\.4\.un31_pwm_out_0 has multiple drivers .</Dynamic>
+            <Navigation>BN161</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\pwm_nco.vhd</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>7</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>18</Navigation>
+            <Navigation>Net Gen_PWMs\.4\.un31_pwm_out_0 has multiple drivers .</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>BN161 :&quot;c:\users\admin\documents\nco-v3\src\pwm_nco.vhd&quot;:5:7:5:18|Net Gen_PWMs\.4\.un31_pwm_out_1 has multiple drivers .</Dynamic>
+            <Navigation>BN161</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\pwm_nco.vhd</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>7</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>18</Navigation>
+            <Navigation>Net Gen_PWMs\.4\.un31_pwm_out_1 has multiple drivers .</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>BN161 :&quot;c:\users\admin\documents\nco-v3\src\pwm_nco.vhd&quot;:5:7:5:18|Net Gen_PWMs\.4\.un31_pwm_out_2 has multiple drivers .</Dynamic>
+            <Navigation>BN161</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\pwm_nco.vhd</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>7</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>18</Navigation>
+            <Navigation>Net Gen_PWMs\.4\.un31_pwm_out_2 has multiple drivers .</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>BN161 :&quot;c:\users\admin\documents\nco-v3\src\pwm_nco.vhd&quot;:5:7:5:18|Net Gen_PWMs\.4\.un31_pwm_out_3 has multiple drivers .</Dynamic>
+            <Navigation>BN161</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\pwm_nco.vhd</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>7</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>18</Navigation>
+            <Navigation>Net Gen_PWMs\.4\.un31_pwm_out_3 has multiple drivers .</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>BN161 :&quot;c:\users\admin\documents\nco-v3\src\pwm_nco.vhd&quot;:5:7:5:18|Net Gen_PWMs\.4\.un31_pwm_out_4 has multiple drivers .</Dynamic>
+            <Navigation>BN161</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\pwm_nco.vhd</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>7</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>18</Navigation>
+            <Navigation>Net Gen_PWMs\.4\.un31_pwm_out_4 has multiple drivers .</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>BN161 :&quot;c:\users\admin\documents\nco-v3\src\pwm_nco.vhd&quot;:5:7:5:18|Net Gen_PWMs\.4\.un31_pwm_out_5 has multiple drivers .</Dynamic>
+            <Navigation>BN161</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\pwm_nco.vhd</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>7</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>18</Navigation>
+            <Navigation>Net Gen_PWMs\.4\.un31_pwm_out_5 has multiple drivers .</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>BN161 :&quot;c:\users\admin\documents\nco-v3\src\pwm_nco.vhd&quot;:5:7:5:18|Net Gen_PWMs\.4\.un31_pwm_out_6 has multiple drivers .</Dynamic>
+            <Navigation>BN161</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\pwm_nco.vhd</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>7</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>18</Navigation>
+            <Navigation>Net Gen_PWMs\.4\.un31_pwm_out_6 has multiple drivers .</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>BN161 :&quot;c:\users\admin\documents\nco-v3\src\pwm_nco.vhd&quot;:5:7:5:18|Net Gen_PWMs\.4\.un31_pwm_out_7 has multiple drivers .</Dynamic>
+            <Navigation>BN161</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\pwm_nco.vhd</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>7</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>18</Navigation>
+            <Navigation>Net Gen_PWMs\.4\.un31_pwm_out_7 has multiple drivers .</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>BN161 :&quot;c:\users\admin\documents\nco-v3\src\pwm_nco.vhd&quot;:5:7:5:18|Net Gen_PWMs\.4\.un31_pwm_out_8 has multiple drivers .</Dynamic>
+            <Navigation>BN161</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\pwm_nco.vhd</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>7</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>18</Navigation>
+            <Navigation>Net Gen_PWMs\.4\.un31_pwm_out_8 has multiple drivers .</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>BN161 :&quot;c:\users\admin\documents\nco-v3\src\pwm_nco.vhd&quot;:5:7:5:18|Net Gen_PWMs\.4\.un31_pwm_out_9 has multiple drivers .</Dynamic>
+            <Navigation>BN161</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\pwm_nco.vhd</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>7</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>18</Navigation>
+            <Navigation>Net Gen_PWMs\.4\.un31_pwm_out_9 has multiple drivers .</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>BN161 :&quot;c:\users\admin\documents\nco-v3\src\pwm_nco.vhd&quot;:5:7:5:18|Net Gen_PWMs\.4\.un31_pwm_out_10 has multiple drivers .</Dynamic>
+            <Navigation>BN161</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\pwm_nco.vhd</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>7</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>18</Navigation>
+            <Navigation>Net Gen_PWMs\.4\.un31_pwm_out_10 has multiple drivers .</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>BN161 :&quot;c:\users\admin\documents\nco-v3\src\pwm_nco.vhd&quot;:5:7:5:18|Net Gen_PWMs\.4\.un31_pwm_out_11 has multiple drivers .</Dynamic>
+            <Navigation>BN161</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\pwm_nco.vhd</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>7</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>18</Navigation>
+            <Navigation>Net Gen_PWMs\.4\.un31_pwm_out_11 has multiple drivers .</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>BN161 :&quot;c:\users\admin\documents\nco-v3\src\pwm_nco.vhd&quot;:5:7:5:18|Net Gen_PWMs\.4\.un31_pwm_out_12 has multiple drivers .</Dynamic>
+            <Navigation>BN161</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\pwm_nco.vhd</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>7</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>18</Navigation>
+            <Navigation>Net Gen_PWMs\.4\.un31_pwm_out_12 has multiple drivers .</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>BN161 :&quot;c:\users\admin\documents\nco-v3\src\pwm_nco.vhd&quot;:5:7:5:18|Net Gen_PWMs\.4\.un31_pwm_out_13 has multiple drivers .</Dynamic>
+            <Navigation>BN161</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\pwm_nco.vhd</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>7</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>18</Navigation>
+            <Navigation>Net Gen_PWMs\.4\.un31_pwm_out_13 has multiple drivers .</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>BN161 :&quot;c:\users\admin\documents\nco-v3\src\pwm_nco.vhd&quot;:5:7:5:18|Net Gen_PWMs\.4\.un31_pwm_out_14 has multiple drivers .</Dynamic>
+            <Navigation>BN161</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\pwm_nco.vhd</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>7</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>18</Navigation>
+            <Navigation>Net Gen_PWMs\.4\.un31_pwm_out_14 has multiple drivers .</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>BN161 :&quot;c:\users\admin\documents\nco-v3\src\pwm_nco.vhd&quot;:5:7:5:18|Net Gen_PWMs\.4\.un31_pwm_out_15 has multiple drivers .</Dynamic>
+            <Navigation>BN161</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\pwm_nco.vhd</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>7</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>18</Navigation>
+            <Navigation>Net Gen_PWMs\.4\.un31_pwm_out_15 has multiple drivers .</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>BN161 :&quot;c:\users\admin\documents\nco-v3\src\pwm_nco.vhd&quot;:5:7:5:18|Net Gen_PWMs\.5\.un38_pwm_out_0 has multiple drivers .</Dynamic>
+            <Navigation>BN161</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\pwm_nco.vhd</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>7</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>18</Navigation>
+            <Navigation>Net Gen_PWMs\.5\.un38_pwm_out_0 has multiple drivers .</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>BN161 :&quot;c:\users\admin\documents\nco-v3\src\pwm_nco.vhd&quot;:5:7:5:18|Net Gen_PWMs\.5\.un38_pwm_out_1 has multiple drivers .</Dynamic>
+            <Navigation>BN161</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\pwm_nco.vhd</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>7</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>18</Navigation>
+            <Navigation>Net Gen_PWMs\.5\.un38_pwm_out_1 has multiple drivers .</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>BN161 :&quot;c:\users\admin\documents\nco-v3\src\pwm_nco.vhd&quot;:5:7:5:18|Net Gen_PWMs\.5\.un38_pwm_out_2 has multiple drivers .</Dynamic>
+            <Navigation>BN161</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\pwm_nco.vhd</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>7</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>18</Navigation>
+            <Navigation>Net Gen_PWMs\.5\.un38_pwm_out_2 has multiple drivers .</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>BN161 :&quot;c:\users\admin\documents\nco-v3\src\pwm_nco.vhd&quot;:5:7:5:18|Net Gen_PWMs\.5\.un38_pwm_out_3 has multiple drivers .</Dynamic>
+            <Navigation>BN161</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\pwm_nco.vhd</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>7</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>18</Navigation>
+            <Navigation>Net Gen_PWMs\.5\.un38_pwm_out_3 has multiple drivers .</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>BN161 :&quot;c:\users\admin\documents\nco-v3\src\pwm_nco.vhd&quot;:5:7:5:18|Net Gen_PWMs\.5\.un38_pwm_out_4 has multiple drivers .</Dynamic>
+            <Navigation>BN161</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\pwm_nco.vhd</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>7</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>18</Navigation>
+            <Navigation>Net Gen_PWMs\.5\.un38_pwm_out_4 has multiple drivers .</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>BN161 :&quot;c:\users\admin\documents\nco-v3\src\pwm_nco.vhd&quot;:5:7:5:18|Net Gen_PWMs\.5\.un38_pwm_out_5 has multiple drivers .</Dynamic>
+            <Navigation>BN161</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\pwm_nco.vhd</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>7</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>18</Navigation>
+            <Navigation>Net Gen_PWMs\.5\.un38_pwm_out_5 has multiple drivers .</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>BN161 :&quot;c:\users\admin\documents\nco-v3\src\pwm_nco.vhd&quot;:5:7:5:18|Net Gen_PWMs\.5\.un38_pwm_out_6 has multiple drivers .</Dynamic>
+            <Navigation>BN161</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\pwm_nco.vhd</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>7</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>18</Navigation>
+            <Navigation>Net Gen_PWMs\.5\.un38_pwm_out_6 has multiple drivers .</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>BN161 :&quot;c:\users\admin\documents\nco-v3\src\pwm_nco.vhd&quot;:5:7:5:18|Net Gen_PWMs\.5\.un38_pwm_out_7 has multiple drivers .</Dynamic>
+            <Navigation>BN161</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\pwm_nco.vhd</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>7</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>18</Navigation>
+            <Navigation>Net Gen_PWMs\.5\.un38_pwm_out_7 has multiple drivers .</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>BN161 :&quot;c:\users\admin\documents\nco-v3\src\pwm_nco.vhd&quot;:5:7:5:18|Net Gen_PWMs\.5\.un38_pwm_out_8 has multiple drivers .</Dynamic>
+            <Navigation>BN161</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\pwm_nco.vhd</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>7</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>18</Navigation>
+            <Navigation>Net Gen_PWMs\.5\.un38_pwm_out_8 has multiple drivers .</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>BN161 :&quot;c:\users\admin\documents\nco-v3\src\pwm_nco.vhd&quot;:5:7:5:18|Net Gen_PWMs\.5\.un38_pwm_out_9 has multiple drivers .</Dynamic>
+            <Navigation>BN161</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\pwm_nco.vhd</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>7</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>18</Navigation>
+            <Navigation>Net Gen_PWMs\.5\.un38_pwm_out_9 has multiple drivers .</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>BN161 :&quot;c:\users\admin\documents\nco-v3\src\pwm_nco.vhd&quot;:5:7:5:18|Net Gen_PWMs\.5\.un38_pwm_out_10 has multiple drivers .</Dynamic>
+            <Navigation>BN161</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\pwm_nco.vhd</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>7</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>18</Navigation>
+            <Navigation>Net Gen_PWMs\.5\.un38_pwm_out_10 has multiple drivers .</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>BN161 :&quot;c:\users\admin\documents\nco-v3\src\pwm_nco.vhd&quot;:5:7:5:18|Net Gen_PWMs\.5\.un38_pwm_out_11 has multiple drivers .</Dynamic>
+            <Navigation>BN161</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\pwm_nco.vhd</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>7</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>18</Navigation>
+            <Navigation>Net Gen_PWMs\.5\.un38_pwm_out_11 has multiple drivers .</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>BN161 :&quot;c:\users\admin\documents\nco-v3\src\pwm_nco.vhd&quot;:5:7:5:18|Net Gen_PWMs\.5\.un38_pwm_out_12 has multiple drivers .</Dynamic>
+            <Navigation>BN161</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\pwm_nco.vhd</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>7</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>18</Navigation>
+            <Navigation>Net Gen_PWMs\.5\.un38_pwm_out_12 has multiple drivers .</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>BN161 :&quot;c:\users\admin\documents\nco-v3\src\pwm_nco.vhd&quot;:5:7:5:18|Net Gen_PWMs\.5\.un38_pwm_out_13 has multiple drivers .</Dynamic>
+            <Navigation>BN161</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\pwm_nco.vhd</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>7</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>18</Navigation>
+            <Navigation>Net Gen_PWMs\.5\.un38_pwm_out_13 has multiple drivers .</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>BN161 :&quot;c:\users\admin\documents\nco-v3\src\pwm_nco.vhd&quot;:5:7:5:18|Net Gen_PWMs\.5\.un38_pwm_out_14 has multiple drivers .</Dynamic>
+            <Navigation>BN161</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\pwm_nco.vhd</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>7</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>18</Navigation>
+            <Navigation>Net Gen_PWMs\.5\.un38_pwm_out_14 has multiple drivers .</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>BN161 :&quot;c:\users\admin\documents\nco-v3\src\pwm_nco.vhd&quot;:5:7:5:18|Net Gen_PWMs\.5\.un38_pwm_out_15 has multiple drivers .</Dynamic>
+            <Navigation>BN161</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\pwm_nco.vhd</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>7</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>18</Navigation>
+            <Navigation>Net Gen_PWMs\.5\.un38_pwm_out_15 has multiple drivers .</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>BN161 :&quot;c:\users\admin\documents\nco-v3\src\pwm_nco.vhd&quot;:5:7:5:18|Net Gen_PWMs\.6\.un45_pwm_out_0 has multiple drivers .</Dynamic>
+            <Navigation>BN161</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\pwm_nco.vhd</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>7</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>18</Navigation>
+            <Navigation>Net Gen_PWMs\.6\.un45_pwm_out_0 has multiple drivers .</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>BN161 :&quot;c:\users\admin\documents\nco-v3\src\pwm_nco.vhd&quot;:5:7:5:18|Net Gen_PWMs\.6\.un45_pwm_out_1 has multiple drivers .</Dynamic>
+            <Navigation>BN161</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\pwm_nco.vhd</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>7</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>18</Navigation>
+            <Navigation>Net Gen_PWMs\.6\.un45_pwm_out_1 has multiple drivers .</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>BN161 :&quot;c:\users\admin\documents\nco-v3\src\pwm_nco.vhd&quot;:5:7:5:18|Net Gen_PWMs\.6\.un45_pwm_out_2 has multiple drivers .</Dynamic>
+            <Navigation>BN161</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\pwm_nco.vhd</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>7</Navigation>
+            <Navigation>5</Navigation>
+            <Navigation>18</Navigation>
+            <Navigation>Net Gen_PWMs\.6\.un45_pwm_out_2 has multiple drivers .</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>MO129 :&quot;c:\users\admin\documents\nco-v3\src\nco.vhd&quot;:47:8:47:9|Sequential instance Gen_NCOs.6.NCO_inst.phase[0] is reduced to a combinational gate by constant propagation.</Dynamic>
+            <Navigation>MO129</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\nco.vhd</Navigation>
+            <Navigation>47</Navigation>
+            <Navigation>8</Navigation>
+            <Navigation>47</Navigation>
+            <Navigation>9</Navigation>
+            <Navigation>Sequential instance Gen_NCOs.6.NCO_inst.phase[0] is reduced to a combinational gate by constant propagation.</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>MO129 :&quot;c:\users\admin\documents\nco-v3\src\nco.vhd&quot;:47:8:47:9|Sequential instance Gen_NCOs.0.NCO_inst.phase[0] is reduced to a combinational gate by constant propagation.</Dynamic>
+            <Navigation>MO129</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\nco.vhd</Navigation>
+            <Navigation>47</Navigation>
+            <Navigation>8</Navigation>
+            <Navigation>47</Navigation>
+            <Navigation>9</Navigation>
+            <Navigation>Sequential instance Gen_NCOs.0.NCO_inst.phase[0] is reduced to a combinational gate by constant propagation.</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>MO129 :&quot;c:\users\admin\documents\nco-v3\src\nco.vhd&quot;:47:8:47:9|Sequential instance Gen_NCOs.3.NCO_inst.phase[0] is reduced to a combinational gate by constant propagation.</Dynamic>
+            <Navigation>MO129</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\nco.vhd</Navigation>
+            <Navigation>47</Navigation>
+            <Navigation>8</Navigation>
+            <Navigation>47</Navigation>
+            <Navigation>9</Navigation>
+            <Navigation>Sequential instance Gen_NCOs.3.NCO_inst.phase[0] is reduced to a combinational gate by constant propagation.</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>MO129 :&quot;c:\users\admin\documents\nco-v3\src\nco.vhd&quot;:47:8:47:9|Sequential instance Gen_NCOs.3.NCO_inst.phase[1] is reduced to a combinational gate by constant propagation.</Dynamic>
+            <Navigation>MO129</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\nco.vhd</Navigation>
+            <Navigation>47</Navigation>
+            <Navigation>8</Navigation>
+            <Navigation>47</Navigation>
+            <Navigation>9</Navigation>
+            <Navigation>Sequential instance Gen_NCOs.3.NCO_inst.phase[1] is reduced to a combinational gate by constant propagation.</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>MO129 :&quot;c:\users\admin\documents\nco-v3\src\nco.vhd&quot;:47:8:47:9|Sequential instance Gen_NCOs.3.NCO_inst.phase[2] is reduced to a combinational gate by constant propagation.</Dynamic>
+            <Navigation>MO129</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\nco.vhd</Navigation>
+            <Navigation>47</Navigation>
+            <Navigation>8</Navigation>
+            <Navigation>47</Navigation>
+            <Navigation>9</Navigation>
+            <Navigation>Sequential instance Gen_NCOs.3.NCO_inst.phase[2] is reduced to a combinational gate by constant propagation.</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>MO129 :&quot;c:\users\admin\documents\nco-v3\src\nco.vhd&quot;:47:8:47:9|Sequential instance Gen_NCOs.5.NCO_inst.phase[0] is reduced to a combinational gate by constant propagation.</Dynamic>
+            <Navigation>MO129</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\nco.vhd</Navigation>
+            <Navigation>47</Navigation>
+            <Navigation>8</Navigation>
+            <Navigation>47</Navigation>
+            <Navigation>9</Navigation>
+            <Navigation>Sequential instance Gen_NCOs.5.NCO_inst.phase[0] is reduced to a combinational gate by constant propagation.</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>MO129 :&quot;c:\users\admin\documents\nco-v3\src\nco.vhd&quot;:47:8:47:9|Sequential instance Gen_NCOs.5.NCO_inst.phase[1] is reduced to a combinational gate by constant propagation.</Dynamic>
+            <Navigation>MO129</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\nco.vhd</Navigation>
+            <Navigation>47</Navigation>
+            <Navigation>8</Navigation>
+            <Navigation>47</Navigation>
+            <Navigation>9</Navigation>
+            <Navigation>Sequential instance Gen_NCOs.5.NCO_inst.phase[1] is reduced to a combinational gate by constant propagation.</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>MO129 :&quot;c:\users\admin\documents\nco-v3\src\nco.vhd&quot;:47:8:47:9|Sequential instance Gen_NCOs.4.NCO_inst.phase[0] is reduced to a combinational gate by constant propagation.</Dynamic>
+            <Navigation>MO129</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\nco.vhd</Navigation>
+            <Navigation>47</Navigation>
+            <Navigation>8</Navigation>
+            <Navigation>47</Navigation>
+            <Navigation>9</Navigation>
+            <Navigation>Sequential instance Gen_NCOs.4.NCO_inst.phase[0] is reduced to a combinational gate by constant propagation.</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>MO129 :&quot;c:\users\admin\documents\nco-v3\src\nco.vhd&quot;:47:8:47:9|Sequential instance Gen_NCOs.2.NCO_inst.phase[0] is reduced to a combinational gate by constant propagation.</Dynamic>
+            <Navigation>MO129</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\nco.vhd</Navigation>
+            <Navigation>47</Navigation>
+            <Navigation>8</Navigation>
+            <Navigation>47</Navigation>
+            <Navigation>9</Navigation>
+            <Navigation>Sequential instance Gen_NCOs.2.NCO_inst.phase[0] is reduced to a combinational gate by constant propagation.</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>MO129 :&quot;c:\users\admin\documents\nco-v3\src\nco.vhd&quot;:47:8:47:9|Sequential instance Gen_NCOs.7.NCO_inst.phase[0] is reduced to a combinational gate by constant propagation.</Dynamic>
+            <Navigation>MO129</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\nco.vhd</Navigation>
+            <Navigation>47</Navigation>
+            <Navigation>8</Navigation>
+            <Navigation>47</Navigation>
+            <Navigation>9</Navigation>
+            <Navigation>Sequential instance Gen_NCOs.7.NCO_inst.phase[0] is reduced to a combinational gate by constant propagation.</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>MO129 :&quot;c:\users\admin\documents\nco-v3\src\nco.vhd&quot;:47:8:47:9|Sequential instance Gen_NCOs.7.NCO_inst.phase[1] is reduced to a combinational gate by constant propagation.</Dynamic>
+            <Navigation>MO129</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\nco.vhd</Navigation>
+            <Navigation>47</Navigation>
+            <Navigation>8</Navigation>
+            <Navigation>47</Navigation>
+            <Navigation>9</Navigation>
+            <Navigation>Sequential instance Gen_NCOs.7.NCO_inst.phase[1] is reduced to a combinational gate by constant propagation.</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>MO129 :&quot;c:\users\admin\documents\nco-v3\src\nco.vhd&quot;:47:8:47:9|Sequential instance Gen_NCOs.7.NCO_inst.phase[2] is reduced to a combinational gate by constant propagation.</Dynamic>
+            <Navigation>MO129</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\nco.vhd</Navigation>
+            <Navigation>47</Navigation>
+            <Navigation>8</Navigation>
+            <Navigation>47</Navigation>
+            <Navigation>9</Navigation>
+            <Navigation>Sequential instance Gen_NCOs.7.NCO_inst.phase[2] is reduced to a combinational gate by constant propagation.</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>MO129 :&quot;c:\users\admin\documents\nco-v3\src\nco.vhd&quot;:47:8:47:9|Sequential instance Gen_NCOs.7.NCO_inst.phase[3] is reduced to a combinational gate by constant propagation.</Dynamic>
+            <Navigation>MO129</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\nco.vhd</Navigation>
+            <Navigation>47</Navigation>
+            <Navigation>8</Navigation>
+            <Navigation>47</Navigation>
+            <Navigation>9</Navigation>
+            <Navigation>Sequential instance Gen_NCOs.7.NCO_inst.phase[3] is reduced to a combinational gate by constant propagation.</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>MO129 :&quot;c:\users\admin\documents\nco-v3\src\nco.vhd&quot;:47:8:47:9|Sequential instance Gen_NCOs.1.NCO_inst.phase[0] is reduced to a combinational gate by constant propagation.</Dynamic>
+            <Navigation>MO129</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\nco.vhd</Navigation>
+            <Navigation>47</Navigation>
+            <Navigation>8</Navigation>
+            <Navigation>47</Navigation>
+            <Navigation>9</Navigation>
+            <Navigation>Sequential instance Gen_NCOs.1.NCO_inst.phase[0] is reduced to a combinational gate by constant propagation.</Navigation>
+        </Message>
+        <Message>
+            <ID>2019991</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>MO129 :&quot;c:\users\admin\documents\nco-v3\src\nco.vhd&quot;:47:8:47:9|Sequential instance Gen_NCOs.1.NCO_inst.phase[1] is reduced to a combinational gate by constant propagation.</Dynamic>
+            <Navigation>MO129</Navigation>
+            <Navigation>c:\users\admin\documents\nco-v3\src\nco.vhd</Navigation>
+            <Navigation>47</Navigation>
+            <Navigation>8</Navigation>
+            <Navigation>47</Navigation>
+            <Navigation>9</Navigation>
+            <Navigation>Sequential instance Gen_NCOs.1.NCO_inst.phase[1] is reduced to a combinational gate by constant propagation.</Navigation>
+        </Message>
+        <Message>
+            <ID>2019993</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>MT420 |Found inferred clock pwm_nco_demo|clk_i with period 5.00ns. Please declare a user-defined clock on port clk_i.</Dynamic>
+            <Navigation>MT420</Navigation>
+            <Navigation>Found inferred clock pwm_nco_demo|clk_i with period 5.00ns. Please declare a user-defined clock on port clk_i.</Navigation>
+        </Message>
+    </Task>
+</BaliMessageLog>

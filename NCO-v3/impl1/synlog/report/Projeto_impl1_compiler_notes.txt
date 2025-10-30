@@ -1,0 +1,12 @@
+@N|Running in 64-bit mode
+@N|Running in 64-bit mode
+@N:"C:\Users\Admin\Documents\NCO-v3\src\pwm_nco.vhd":5:7:5:18|Top entity is set to pwm_nco_demo.
+@N: CD140 :	| Using the VHDL 1993 Standard for file 'C:\lscc\diamond\3.14\cae_library\synthesis\vhdl\ecp5u.vhd'.
+@N: CD140 :	| Using the VHDL 1993 Standard for file 'C:\Users\Admin\Documents\NCO-v3\src\sine_lut.vhd'.
+@N: CD140 :	| Using the VHDL 1993 Standard for file 'C:\Users\Admin\Documents\NCO-v3\src\nco.vhd'.
+@N: CD140 :	| Using the VHDL 1993 Standard for file 'C:\Users\Admin\Documents\NCO-v3\src\pwm_nco.vhd'.
+@N: CD630 :"C:\Users\Admin\Documents\NCO-v3\src\pwm_nco.vhd":5:7:5:18|Synthesizing work.pwm_nco_demo.rtl.
+@N: CD630 :"C:\Users\Admin\Documents\NCO-v3\src\nco.vhd":6:7:6:9|Synthesizing work.nco.rtl.
+@N: CD630 :"C:\Users\Admin\Documents\NCO-v3\src\sine_lut.vhd":6:7:6:14|Synthesizing work.sine_lut.rtl.
+@N|Running in 64-bit mode
+
